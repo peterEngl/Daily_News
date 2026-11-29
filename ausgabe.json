@@ -1,31 +1,31 @@
 {
-  "nummer": 14,
-  "datum": "2026-11-26",
-  "redaktionsschluss": "06:50",
+  "nummer": 15,
+  "datum": "2026-11-29",
+  "redaktionsschluss": "06:40",
   "aufmacher": {
-    "ressort": "Künstliche Intelligenz",
-    "titel": "Nvidia liefert keine H200-Chips mehr nach China",
-    "vorspann": "Auf der Telefonkonferenz zu den Quartalszahlen sagte Nvidia-Managerin Colette Kress, lizenzierte Hopper-Chips seien nicht mehr in der Prognose enthalten.",
+    "ressort": "Krypto",
+    "titel": "Bitcoin-ETFs verzeichnen Rekordabflüsse im November",
+    "vorspann": "Der Bitcoin-Kurs liegt zum Wochenende knapp unter 60.000 Dollar, während US-Spot-ETFs im November so viel Geld verloren haben wie nie seit dem Start.",
     "absaetze": [
-      "Laut Berichten über die Telefonkonferenz vom 17. November hat Nvidia die Lieferung lizenzierter Hopper-Rechenchips, darunter der H200, nach China eingestellt. Kress nannte für das Quartal bis 25. Oktober Verkäufe solcher Produkte nach China von 2,4 Milliarden Dollar, rund 2 Prozent des Gesamtumsatzes.",
-      "Einen Grund für den Stopp nannte sie laut den Berichten nicht; auch ob er dauerhaft ist, blieb offen. Die Titelbezeichnung von Kress wird in den Quellen unterschiedlich angegeben. Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten wir nicht öffnen."
+      "Laut Berichten schloss Bitcoin den 27. November bei rund 59.900 Dollar und verlor im November etwa 26 Prozent. Die Abflüsse aus den US-Spot-ETFs liegen demnach auf Rekordniveau; je nach Datenquelle werden bis Ende November 5,39 bis 5,78 Milliarden Dollar genannt, deutlich mehr als der bisherige Monatsrekord von 4,51 Milliarden Dollar.",
+      "Als größter Abgeber am Freitag wird BlackRocks IBIT genannt. Die Zahlen unterscheiden sich je nach Quelle und Stichtag. Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten wir nicht öffnen. Keine Anlageberatung."
     ],
     "quellen": [
       {
-        "name": "TimesLive (Agenturmeldung)",
-        "url": "https://www.timeslive.co.za/news/sci-tech/2026-11-18-nvidia-stops-shipping-us-approved-ai-chips-to-china/"
+        "name": "crypto.news",
+        "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026/"
       },
       {
-        "name": "TweakTown",
-        "url": "https://www.tweaktown.com/news/114771/nvidia-stops-shipping-licensed-hopper-ai-chips-including-h200-to-china/index.html"
+        "name": "Forexcrunch",
+        "url": "https://www.forexcrunch.com/blog/2026/11/27/bitcoin-etf-record-outflows-november-2026/"
+      },
+      {
+        "name": "CoinDesk",
+        "url": "https://www.coindesk.com/daybook-us/2026/11/24/bitcoin-drops-as-november-spot-etf-outflows-increase-to-record-usd4-71-billion"
       }
     ]
   },
   "termine": [
-    {
-      "datum": "2026-11-26",
-      "text": "US-Feiertag Thanksgiving, am 27.11. verkürzter Börsenhandel in den USA"
-    },
     {
       "datum": "2026-11-30",
       "text": "Laut Wochenrückblick will MSCI Strategy nach dem 30.11. aus seinen globalen Indizes entfernen"
@@ -35,21 +35,8 @@
     {
       "id": "ki",
       "titel": "Künstliche Intelligenz",
-      "keineMeldungen": null,
-      "hauptartikel": {
-        "dachzeile": "Chips",
-        "titel": "Nvidia stoppt H200-Lieferungen nach China",
-        "absaetze": [
-          "Nvidia hat laut Berichten über seine Quartalszahlen die Auslieferung lizenzierter Hopper-Chips nach China beendet. Nach Darstellung des Unternehmens enthält die Prognose keine solchen Produkte mehr. Weitere Lieferungen sind demnach derzeit nicht geplant.",
-          "Die Angaben stützen sich auf Suchergebnisse; den Artikel selbst konnten wir nicht öffnen."
-        ],
-        "quellen": [
-          {
-            "name": "TweakTown",
-            "url": "https://www.tweaktown.com/news/114771/nvidia-stops-shipping-licensed-hopper-ai-chips-including-h200-to-china/index.html"
-          }
-        ]
-      },
+      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden. Zuletzt berichteten wir über Nvidias Lieferstopp für H200-Chips nach China.",
+      "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
     },
@@ -64,10 +51,38 @@
     {
       "id": "krypto",
       "titel": "Krypto",
-      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung.",
-      "hauptartikel": null,
+      "keineMeldungen": null,
+      "hauptartikel": {
+        "dachzeile": "Märkte",
+        "titel": "Bitcoin nahe 60.000 Dollar nach Rekordabflüssen",
+        "absaetze": [
+          "Bitcoin notiert zum Wochenende knapp unter 60.000 Dollar. Berichten zufolge fiel der Kurs im November um rund ein Viertel und erreichte zwischenzeitlich ein Tief bei etwa 55.100 Dollar, den niedrigsten Stand seit September 2024.",
+          "Die Angaben stützen sich auf Suchergebnisse; den Artikel selbst konnten wir nicht öffnen. Keine Anlageberatung."
+        ],
+        "quellen": [
+          {
+            "name": "Cryptonomist",
+            "url": "https://en.cryptonomist.ch/2026/11/28/bitcoin-price-decline-3/"
+          },
+          {
+            "name": "crypto.news",
+            "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026/"
+          }
+        ]
+      },
       "artikel": [],
-      "kurzmeldungen": []
+      "kurzmeldungen": [
+        {
+          "titel": "Abflussserie bei Bitcoin-ETFs",
+          "text": "Laut einem Bericht dauert die Serie von Nettoabflüssen aus US-Spot-Bitcoin-ETFs 16 Handelstage; am Freitag gingen demnach netto 389 Millionen Dollar ab. Die Zahl ließ sich nicht an einer zweiten Quelle prüfen.",
+          "quellen": [
+            {
+              "name": "Forexcrunch",
+              "url": "https://www.forexcrunch.com/blog/2026/11/27/bitcoin-etf-record-outflows-november-2026/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
