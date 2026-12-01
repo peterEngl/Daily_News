@@ -1,34 +1,30 @@
 {
-  "nummer": 15,
-  "datum": "2026-11-29",
+  "nummer": 16,
+  "datum": "2026-12-01",
   "redaktionsschluss": "06:40",
   "aufmacher": {
-    "ressort": "Krypto",
-    "titel": "Bitcoin-ETFs verzeichnen Rekordabflüsse im November",
-    "vorspann": "Der Bitcoin-Kurs liegt zum Wochenende knapp unter 60.000 Dollar, während US-Spot-ETFs im November so viel Geld verloren haben wie nie seit dem Start.",
+    "ressort": "Games",
+    "titel": "The Game Awards 2026: GTA VI führt die Nominierungen an",
+    "vorspann": "Die Nominierten der Game Awards stehen fest. Berichten zufolge liegt Grand Theft Auto VI mit acht Nominierungen vorn; die Gala findet am 10. Dezember in Los Angeles statt.",
     "absaetze": [
-      "Laut Berichten schloss Bitcoin den 27. November bei rund 59.900 Dollar und verlor im November etwa 26 Prozent. Die Abflüsse aus den US-Spot-ETFs liegen demnach auf Rekordniveau; je nach Datenquelle werden bis Ende November 5,39 bis 5,78 Milliarden Dollar genannt, deutlich mehr als der bisherige Monatsrekord von 4,51 Milliarden Dollar.",
-      "Als größter Abgeber am Freitag wird BlackRocks IBIT genannt. Die Zahlen unterscheiden sich je nach Quelle und Stichtag. Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten wir nicht öffnen. Keine Anlageberatung."
+      "Laut Dexerto führt GTA VI die Liste mit acht Nominierungen an. Als weitere Anwärter auf das Spiel des Jahres werden unter anderem Fable, Final Fantasy VII Revelation, God of War Laufey, Resident Evil Veronica und The Witcher 4 genannt.",
+      "Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten wir nicht öffnen. Der genaue Zeitpunkt der Nominierungsbekanntgabe ließ sich nicht klären."
     ],
     "quellen": [
       {
-        "name": "crypto.news",
-        "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026/"
+        "name": "Dexerto",
+        "url": "https://www.dexerto.com/gaming/the-game-awards-2026-3428374"
       },
       {
-        "name": "Forexcrunch",
-        "url": "https://www.forexcrunch.com/blog/2026/11/27/bitcoin-etf-record-outflows-november-2026/"
-      },
-      {
-        "name": "CoinDesk",
-        "url": "https://www.coindesk.com/daybook-us/2026/11/24/bitcoin-drops-as-november-spot-etf-outflows-increase-to-record-usd4-71-billion"
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced"
       }
     ]
   },
   "termine": [
     {
-      "datum": "2026-11-30",
-      "text": "Laut Wochenrückblick will MSCI Strategy nach dem 30.11. aus seinen globalen Indizes entfernen"
+      "datum": "2026-12-10",
+      "text": "The Game Awards 2026 im Peacock Theater, Los Angeles (Beginn 16:30 Uhr Pazifikzeit, in Wien in der Nacht auf den 11.12.)"
     }
   ],
   "ressorts": [
@@ -43,46 +39,35 @@
     {
       "id": "games",
       "titel": "Games",
-      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden. Zuletzt berichteten wir über den Release von GTA VI am 19. November.",
-      "hauptartikel": null,
+      "keineMeldungen": null,
+      "hauptartikel": {
+        "dachzeile": "Auszeichnungen",
+        "titel": "Game Awards: GTA VI mit acht Nominierungen",
+        "absaetze": [
+          "Die Gala der Game Awards ist für den 10. Dezember 2026 angesetzt. Laut Berichten führt GTA VI mit acht Nominierungen das Feld an.",
+          "Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten wir nicht öffnen."
+        ],
+        "quellen": [
+          {
+            "name": "Dexerto",
+            "url": "https://www.dexerto.com/gaming/the-game-awards-2026-3428374"
+          },
+          {
+            "name": "Gematsu",
+            "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced"
+          }
+        ]
+      },
       "artikel": [],
       "kurzmeldungen": []
     },
     {
       "id": "krypto",
       "titel": "Krypto",
-      "keineMeldungen": null,
-      "hauptartikel": {
-        "dachzeile": "Märkte",
-        "titel": "Bitcoin nahe 60.000 Dollar nach Rekordabflüssen",
-        "absaetze": [
-          "Bitcoin notiert zum Wochenende knapp unter 60.000 Dollar. Berichten zufolge fiel der Kurs im November um rund ein Viertel und erreichte zwischenzeitlich ein Tief bei etwa 55.100 Dollar, den niedrigsten Stand seit September 2024.",
-          "Die Angaben stützen sich auf Suchergebnisse; den Artikel selbst konnten wir nicht öffnen. Keine Anlageberatung."
-        ],
-        "quellen": [
-          {
-            "name": "Cryptonomist",
-            "url": "https://en.cryptonomist.ch/2026/11/28/bitcoin-price-decline-3/"
-          },
-          {
-            "name": "crypto.news",
-            "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026/"
-          }
-        ]
-      },
+      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden. Zuletzt berichteten wir über Bitcoin nahe 60.000 Dollar nach Rekordabflüssen im November.",
+      "hauptartikel": null,
       "artikel": [],
-      "kurzmeldungen": [
-        {
-          "titel": "Abflussserie bei Bitcoin-ETFs",
-          "text": "Laut einem Bericht dauert die Serie von Nettoabflüssen aus US-Spot-Bitcoin-ETFs 16 Handelstage; am Freitag gingen demnach netto 389 Millionen Dollar ab. Die Zahl ließ sich nicht an einer zweiten Quelle prüfen.",
-          "quellen": [
-            {
-              "name": "Forexcrunch",
-              "url": "https://www.forexcrunch.com/blog/2026/11/27/bitcoin-etf-record-outflows-november-2026/"
-            }
-          ]
-        }
-      ]
+      "kurzmeldungen": []
     }
   ]
 }
