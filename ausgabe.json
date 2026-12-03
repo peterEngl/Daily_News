@@ -1,27 +1,32 @@
 {
-  "nummer": 17,
-  "datum": "2026-12-02",
-  "redaktionsschluss": "06:41",
+  "nummer": 18,
+  "datum": "2026-12-03",
+  "redaktionsschluss": "06:55",
   "aufmacher": {
-    "ressort": "Games",
-    "titel": "The Game Awards 2026: Abstimmung läuft bis 9. Dezember",
-    "vorspann": "Die Game Awards finden am 10. Dezember in Los Angeles statt. Berichten zufolge führt Grand Theft Auto VI die Nominierungen mit acht an; die Abstimmung endet am 9. Dezember.",
+    "ressort": "Krypto",
+    "titel": "Bitcoin pendelt um 60.000 Dollar – Fed-Entscheid am 9. Dezember im Blick",
+    "vorspann": "Nach dem schwächsten Monat seit 2022 hält sich Bitcoin laut Tagesberichten vom 2. Dezember knapp um die Marke von 60.000 US-Dollar. Die Fed-Zinsentscheidung gilt als nächster wichtiger Termin.",
     "absaetze": [
-      "Laut Dexerto führt GTA VI die Liste mit acht Nominierungen an. Die Gala findet am Donnerstag, 10. Dezember, im Peacock Theater in Los Angeles statt; die Abstimmung endet laut Suchergebnissen am 9. Dezember um 18:00 Uhr Pazifikzeit.",
-      "Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten wir nicht öffnen. Die Listen der Spiel-des-Jahres-Anwärter weichen je nach Quelle voneinander ab, deshalb nennen wir keine Einzelheiten."
+      "Laut finanzen.net lag Bitcoin am 2. Dezember um 12:31 Uhr MEZ bei rund 59.775 US-Dollar, etwas über dem Vortageskurs. Aktiencheck.de beschreibt den November als schwächsten Monat seit 2022 mit hohen Abflüssen aus US-Bitcoin-ETFs.",
+      "Als wichtige Termine nennt finanzen.net die Fed-Zinsentscheidung am 9. Dezember und die US-Inflationsdaten. Aktiencheck.de verweist auf Daten von Glassnode, wonach der Kurs acht Wochen in Folge schwächer schloss und die Zone von 54.000 bis 59.000 Dollar als Unterstützungsband gilt.",
+      "Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten wir nicht öffnen. Kurse sind Momentaufnahmen und je nach Anbieter leicht unterschiedlich. Keine Anlageberatung."
     ],
     "quellen": [
       {
-        "name": "Dexerto",
-        "url": "https://www.dexerto.com/gaming/the-game-awards-2026-3428374"
+        "name": "finanzen.net",
+        "url": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-pendelt-um-60-000-us-dollar-adp-daten-leicht-unter-den-erwartungen-fed-zinserhoehung-im-blick-00-16098479"
       },
       {
-        "name": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced"
+        "name": "aktiencheck.de",
+        "url": "https://aktiencheck.de/artikel/bitcoin-kurs-60737-dollar-nach-dem-schwaechsten-monat-seit-2022-welche-drei"
       }
     ]
   },
   "termine": [
+    {
+      "datum": "2026-12-09",
+      "text": "Fed-Zinsentscheidung (USA), laut finanzen.net wichtiger Termin für den Kryptomarkt"
+    },
     {
       "datum": "2026-12-10",
       "text": "The Game Awards 2026 im Peacock Theater, Los Angeles (Beginn 16:30 Uhr Pazifikzeit, in Wien in der Nacht auf den 11.12.)"
@@ -44,17 +49,17 @@
         "dachzeile": "Auszeichnungen",
         "titel": "Game Awards: GTA VI mit acht Nominierungen",
         "absaetze": [
-          "Die Gala der Game Awards ist für den 10. Dezember 2026 angesetzt, die Abstimmung läuft bis 9. Dezember. Laut Berichten führt GTA VI mit acht Nominierungen das Feld an.",
-          "Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten wir nicht öffnen."
+          "Die Gala der Game Awards findet am 10. Dezember 2026 im Peacock Theater in Los Angeles statt. Laut mehreren Berichten führt Grand Theft Auto VI mit acht Nominierungen das Feld an.",
+          "Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten wir nicht öffnen. Zur Zahl der Nominierungen und zur Auswahl für das Spiel des Jahres weichen die Quellen teils voneinander ab."
         ],
         "quellen": [
           {
-            "name": "Dexerto",
-            "url": "https://www.dexerto.com/gaming/the-game-awards-2026-3428374"
+            "name": "TrueAchievements",
+            "url": "https://www.trueachievements.com/news/gta-6-leads-the-game-awards-2026-with-eight-nominations"
           },
           {
-            "name": "Gematsu",
-            "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced"
+            "name": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/The-Game-Awards-2026-nominees-revealed-with-unreleased-GTA-6-leading-the-pack.1452803.0.html"
           }
         ]
       },
@@ -64,7 +69,7 @@
     {
       "id": "krypto",
       "titel": "Krypto",
-      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden. Zuletzt berichteten wir über Bitcoin nahe 60.000 Dollar nach Rekordabflüssen im November.",
+      "keineMeldungen": "Weitere Meldungen finden Sie im Aufmacher.",
       "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
