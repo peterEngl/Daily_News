@@ -1,24 +1,20 @@
 {
-  "nummer": 18,
-  "datum": "2026-12-03",
-  "redaktionsschluss": "06:55",
+  "nummer": 19,
+  "datum": "2026-12-04",
+  "redaktionsschluss": "06:50",
   "aufmacher": {
     "ressort": "Krypto",
-    "titel": "Bitcoin pendelt um 60.000 Dollar – Fed-Entscheid am 9. Dezember im Blick",
-    "vorspann": "Nach dem schwächsten Monat seit 2022 hält sich Bitcoin laut Tagesberichten vom 2. Dezember knapp um die Marke von 60.000 US-Dollar. Die Fed-Zinsentscheidung gilt als nächster wichtiger Termin.",
+    "titel": "Bitcoin kehrt über 60.000 Dollar zurück – ETF-Abflüsse halten an",
+    "vorspann": "Laut Cryptoticker notiert Bitcoin wieder über der Marke von 60.000 US-Dollar, während die US-Spot-ETFs den neunten Handelstag in Folge Abflüsse verzeichneten.",
     "absaetze": [
-      "Laut finanzen.net lag Bitcoin am 2. Dezember um 12:31 Uhr MEZ bei rund 59.775 US-Dollar, etwas über dem Vortageskurs. Aktiencheck.de beschreibt den November als schwächsten Monat seit 2022 mit hohen Abflüssen aus US-Bitcoin-ETFs.",
-      "Als wichtige Termine nennt finanzen.net die Fed-Zinsentscheidung am 9. Dezember und die US-Inflationsdaten. Aktiencheck.de verweist auf Daten von Glassnode, wonach der Kurs acht Wochen in Folge schwächer schloss und die Zone von 54.000 bis 59.000 Dollar als Unterstützungsband gilt.",
-      "Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten wir nicht öffnen. Kurse sind Momentaufnahmen und je nach Anbieter leicht unterschiedlich. Keine Anlageberatung."
+      "Cryptoticker berichtet, dass Bitcoin zu Wochenbeginn wieder über 60.000 US-Dollar gestiegen ist. Am Dienstagnachmittag nennt der Artikel einen Kurs von rund 55.859 Euro.",
+      "Die US-Spot-ETFs auf Bitcoin verbuchten demnach am Montag Abflüsse von 423,5 Millionen US-Dollar – der neunte Abflusstag in Folge. Zudem seien mehr als die Hälfte der offenen Put-Optionen mit Basispreis 58.000 Dollar zum 4. Dezember aufgelöst worden.",
+      "Der nächste große Termin ist die Zinsentscheidung der US-Notenbank Fed am 9. Dezember. Die Angaben stützen sich auf Suchergebnisse; der Artikel selbst konnte nicht geöffnet werden. Kurse sind Momentaufnahmen. Keine Anlageberatung."
     ],
     "quellen": [
       {
-        "name": "finanzen.net",
-        "url": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-pendelt-um-60-000-us-dollar-adp-daten-leicht-unter-den-erwartungen-fed-zinserhoehung-im-blick-00-16098479"
-      },
-      {
-        "name": "aktiencheck.de",
-        "url": "https://aktiencheck.de/artikel/bitcoin-kurs-60737-dollar-nach-dem-schwaechsten-monat-seit-2022-welche-drei"
+        "name": "Cryptoticker",
+        "url": "https://cryptoticker.io/de/bitcoin-kurs-zurueck-ueber-60000/"
       }
     ]
   },
@@ -36,33 +32,29 @@
     {
       "id": "ki",
       "titel": "Künstliche Intelligenz",
-      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden. Zuletzt berichteten wir über Nvidias Lieferstopp für H200-Chips nach China.",
-      "hauptartikel": null,
+      "keineMeldungen": null,
+      "hauptartikel": {
+        "dachzeile": "Regulierung",
+        "titel": "Altman und Brockman fordern Grenzen für Superintelligenz",
+        "absaetze": [
+          "Laut der Tagesübersicht von AIToolly vom 1. Dezember haben sich nach einem Vorstoß von Anthropic-Chef Dario Amodei für Gesetze zur Verlangsamung der KI-Entwicklung auch die OpenAI-Manager Sam Altman und Greg Brockman geäußert. Sie fordern demnach ebenfalls Beschränkungen für Superintelligenz.",
+          "Die Angaben stützen sich auf ein Suchergebnis eines Nachrichtenaggregators; die Seite selbst konnte nicht geöffnet werden und die Details sind ungeprüft."
+        ],
+        "quellen": [
+          {
+            "name": "AIToolly",
+            "url": "https://aitoolly.com/de/ai-news/2026-12-01"
+          }
+        ]
+      },
       "artikel": [],
       "kurzmeldungen": []
     },
     {
       "id": "games",
       "titel": "Games",
-      "keineMeldungen": null,
-      "hauptartikel": {
-        "dachzeile": "Auszeichnungen",
-        "titel": "Game Awards: GTA VI mit acht Nominierungen",
-        "absaetze": [
-          "Die Gala der Game Awards findet am 10. Dezember 2026 im Peacock Theater in Los Angeles statt. Laut mehreren Berichten führt Grand Theft Auto VI mit acht Nominierungen das Feld an.",
-          "Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten wir nicht öffnen. Zur Zahl der Nominierungen und zur Auswahl für das Spiel des Jahres weichen die Quellen teils voneinander ab."
-        ],
-        "quellen": [
-          {
-            "name": "TrueAchievements",
-            "url": "https://www.trueachievements.com/news/gta-6-leads-the-game-awards-2026-with-eight-nominations"
-          },
-          {
-            "name": "Notebookcheck",
-            "url": "https://www.notebookcheck.net/The-Game-Awards-2026-nominees-revealed-with-unreleased-GTA-6-leading-the-pack.1452803.0.html"
-          }
-        ]
-      },
+      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden. Zuletzt berichteten wir über die Nominierungen der Game Awards; die Gala findet am 10. Dezember statt.",
+      "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
     },
