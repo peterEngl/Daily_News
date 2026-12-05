@@ -1,27 +1,27 @@
 {
-  "nummer": 19,
-  "datum": "2026-12-04",
+  "nummer": 20,
+  "datum": "2026-12-05",
   "redaktionsschluss": "06:50",
   "aufmacher": {
     "ressort": "Krypto",
-    "titel": "Bitcoin kehrt über 60.000 Dollar zurück – ETF-Abflüsse halten an",
-    "vorspann": "Laut Cryptoticker notiert Bitcoin wieder über der Marke von 60.000 US-Dollar, während die US-Spot-ETFs den neunten Handelstag in Folge Abflüsse verzeichneten.",
+    "titel": "Fed-Entscheid am Mittwoch: Markt rechnet mit Zinserhöhung",
+    "vorspann": "Laut Cryptoticker preist der Markt für die Sitzung der US-Notenbank am 9. Dezember eine Zinserhöhung mit rund 95 Prozent Wahrscheinlichkeit ein.",
     "absaetze": [
-      "Cryptoticker berichtet, dass Bitcoin zu Wochenbeginn wieder über 60.000 US-Dollar gestiegen ist. Am Dienstagnachmittag nennt der Artikel einen Kurs von rund 55.859 Euro.",
-      "Die US-Spot-ETFs auf Bitcoin verbuchten demnach am Montag Abflüsse von 423,5 Millionen US-Dollar – der neunte Abflusstag in Folge. Zudem seien mehr als die Hälfte der offenen Put-Optionen mit Basispreis 58.000 Dollar zum 4. Dezember aufgelöst worden.",
-      "Der nächste große Termin ist die Zinsentscheidung der US-Notenbank Fed am 9. Dezember. Die Angaben stützen sich auf Suchergebnisse; der Artikel selbst konnte nicht geöffnet werden. Kurse sind Momentaufnahmen. Keine Anlageberatung."
+      "Cryptoticker beruft sich auf das Tool CME FedWatch: Demnach liegt die Wahrscheinlichkeit einer Zinserhöhung der Fed im Dezember bei etwa 95 Prozent. Für Januar und März seien weitere Schritte deutlich geringer eingepreist.",
+      "Im Hintergrund stehen laut dem Artikel hohe Inflationszahlen; die Kern-PCE-Rate wird mit 3,3 Prozent genannt. Fed-Gouverneur Waller halte auch eine Anhebung um 0,5 Prozentpunkte für denkbar. Als wichtige Unterstützung für Bitcoin nennt der Text die Zone um 58.000 US-Dollar.",
+      "Die Angaben stützen sich auf Suchergebnisse; der Artikel selbst konnte nicht geöffnet werden und ist nach eigener Angabe auf Stand November datiert. Kurse sind Momentaufnahmen. Keine Anlageberatung."
     ],
     "quellen": [
       {
         "name": "Cryptoticker",
-        "url": "https://cryptoticker.io/de/bitcoin-kurs-zurueck-ueber-60000/"
+        "url": "https://cryptoticker.io/de/fed-zinserhoehung-dezember-bitcoin-kurs/"
       }
     ]
   },
   "termine": [
     {
       "datum": "2026-12-09",
-      "text": "Fed-Zinsentscheidung (USA), laut finanzen.net wichtiger Termin für den Kryptomarkt"
+      "text": "Fed-Zinsentscheidung (USA), laut Cryptoticker um 20:00 Uhr Wiener Zeit; wichtiger Termin für den Kryptomarkt"
     },
     {
       "datum": "2026-12-10",
@@ -32,21 +32,8 @@
     {
       "id": "ki",
       "titel": "Künstliche Intelligenz",
-      "keineMeldungen": null,
-      "hauptartikel": {
-        "dachzeile": "Regulierung",
-        "titel": "Altman und Brockman fordern Grenzen für Superintelligenz",
-        "absaetze": [
-          "Laut der Tagesübersicht von AIToolly vom 1. Dezember haben sich nach einem Vorstoß von Anthropic-Chef Dario Amodei für Gesetze zur Verlangsamung der KI-Entwicklung auch die OpenAI-Manager Sam Altman und Greg Brockman geäußert. Sie fordern demnach ebenfalls Beschränkungen für Superintelligenz.",
-          "Die Angaben stützen sich auf ein Suchergebnis eines Nachrichtenaggregators; die Seite selbst konnte nicht geöffnet werden und die Details sind ungeprüft."
-        ],
-        "quellen": [
-          {
-            "name": "AIToolly",
-            "url": "https://aitoolly.com/de/ai-news/2026-12-01"
-          }
-        ]
-      },
+      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden. Zuletzt berichteten wir über Forderungen von Altman und Brockman nach Grenzen für Superintelligenz.",
+      "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
     },
