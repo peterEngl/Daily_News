@@ -1,20 +1,24 @@
 {
-  "nummer": 20,
-  "datum": "2026-12-05",
-  "redaktionsschluss": "06:50",
+  "nummer": 21,
+  "datum": "2026-12-06",
+  "redaktionsschluss": "06:40",
   "aufmacher": {
-    "ressort": "Krypto",
-    "titel": "Fed-Entscheid am Mittwoch: Markt rechnet mit Zinserhöhung",
-    "vorspann": "Laut Cryptoticker preist der Markt für die Sitzung der US-Notenbank am 9. Dezember eine Zinserhöhung mit rund 95 Prozent Wahrscheinlichkeit ein.",
+    "ressort": "Games",
+    "titel": "Game Awards am Donnerstag: GTA VI führt mit acht Nominierungen",
+    "vorspann": "Die Gala findet am 10. Dezember in Los Angeles statt und wird auf über 40 Plattformen übertragen; Grand Theft Auto VI liegt laut Berichten bei den Nominierungen vorn.",
     "absaetze": [
-      "Cryptoticker beruft sich auf das Tool CME FedWatch: Demnach liegt die Wahrscheinlichkeit einer Zinserhöhung der Fed im Dezember bei etwa 95 Prozent. Für Januar und März seien weitere Schritte deutlich geringer eingepreist.",
-      "Im Hintergrund stehen laut dem Artikel hohe Inflationszahlen; die Kern-PCE-Rate wird mit 3,3 Prozent genannt. Fed-Gouverneur Waller halte auch eine Anhebung um 0,5 Prozentpunkte für denkbar. Als wichtige Unterstützung für Bitcoin nennt der Text die Zone um 58.000 US-Dollar.",
-      "Die Angaben stützen sich auf Suchergebnisse; der Artikel selbst konnte nicht geöffnet werden und ist nach eigener Angabe auf Stand November datiert. Kurse sind Momentaufnahmen. Keine Anlageberatung."
+      "Laut Suchergebnissen mehrerer Branchenportale steigt die Verleihung der Game Awards 2026 am Donnerstag, dem 10. Dezember, im Peacock Theater in Los Angeles. Übertragen wird sie unter anderem auf YouTube und Twitch, erstmals auch über Disney+ in den USA und ausgewählten weiteren Märkten.",
+      "Grand Theft Auto VI führt das Feld mit acht Nominierungen an. Als Spiel des Jahres genannt werden unter anderem 007 First Light, Control Resonant, Grand Theft Auto VI, Phantom Blade Zero und Resident Evil Requiem. Fans können noch bis 9. Dezember abstimmen; angekündigt sind außerdem neue Spielvorstellungen und Trailer, unter anderem zu The Witcher 4.",
+      "Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten nicht geöffnet werden und sind inhaltlich ungeprüft."
     ],
     "quellen": [
       {
-        "name": "Cryptoticker",
-        "url": "https://cryptoticker.io/de/fed-zinserhoehung-dezember-bitcoin-kurs/"
+        "name": "Dexerto",
+        "url": "https://www.dexerto.com/gaming/the-game-awards-2026-3428374"
+      },
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced"
       }
     ]
   },
@@ -40,7 +44,7 @@
     {
       "id": "games",
       "titel": "Games",
-      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden. Zuletzt berichteten wir über die Nominierungen der Game Awards; die Gala findet am 10. Dezember statt.",
+      "keineMeldungen": "Weitere Meldungen finden Sie im Aufmacher.",
       "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
@@ -48,7 +52,7 @@
     {
       "id": "krypto",
       "titel": "Krypto",
-      "keineMeldungen": "Weitere Meldungen finden Sie im Aufmacher.",
+      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden. Zuletzt berichteten wir über die erwartete Fed-Entscheidung am 9. Dezember; Details siehe Termine.",
       "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
