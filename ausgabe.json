@@ -1,14 +1,14 @@
 {
-  "nummer": 21,
-  "datum": "2026-12-06",
+  "nummer": 22,
+  "datum": "2026-12-07",
   "redaktionsschluss": "06:40",
   "aufmacher": {
     "ressort": "Games",
     "titel": "Game Awards am Donnerstag: GTA VI führt mit acht Nominierungen",
     "vorspann": "Die Gala findet am 10. Dezember in Los Angeles statt und wird auf über 40 Plattformen übertragen; Grand Theft Auto VI liegt laut Berichten bei den Nominierungen vorn.",
     "absaetze": [
-      "Laut Suchergebnissen mehrerer Branchenportale steigt die Verleihung der Game Awards 2026 am Donnerstag, dem 10. Dezember, im Peacock Theater in Los Angeles. Übertragen wird sie unter anderem auf YouTube und Twitch, erstmals auch über Disney+ in den USA und ausgewählten weiteren Märkten.",
-      "Grand Theft Auto VI führt das Feld mit acht Nominierungen an. Als Spiel des Jahres genannt werden unter anderem 007 First Light, Control Resonant, Grand Theft Auto VI, Phantom Blade Zero und Resident Evil Requiem. Fans können noch bis 9. Dezember abstimmen; angekündigt sind außerdem neue Spielvorstellungen und Trailer, unter anderem zu The Witcher 4.",
+      "Laut Suchergebnissen steigt die Verleihung der Game Awards 2026 am Donnerstag, dem 10. Dezember, im Peacock Theater in Los Angeles. Sie wird auf mehr als 40 digitalen Plattformen übertragen, erstmals auch live über Disney+ in den USA und ausgewählten weiteren Märkten.",
+      "Grand Theft Auto VI führt das Feld mit acht Nominierungen an, darunter Spiel des Jahres und beste Spielregie. Neu ist die Kategorie „Best User Creation“ für Mods, eigene Server und andere von der Community gebaute Inhalte. Zugesagt haben Neuvorstellungen unter anderem zu The Witcher 4, Exodus, Warframe und Guild Wars 2.",
       "Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten nicht geöffnet werden und sind inhaltlich ungeprüft."
     ],
     "quellen": [
@@ -25,7 +25,7 @@
   "termine": [
     {
       "datum": "2026-12-09",
-      "text": "Fed-Zinsentscheidung (USA), laut Cryptoticker um 20:00 Uhr Wiener Zeit; wichtiger Termin für den Kryptomarkt"
+      "text": "Fed-Zinsentscheidung (USA) um 20:00 Uhr Wiener Zeit, Pressekonferenz eine halbe Stunde später; laut Suchergebnissen preisen Märkte eine Zinserhöhung weitgehend ein. Wichtiger Termin für den Kryptomarkt"
     },
     {
       "datum": "2026-12-10",
@@ -52,7 +52,7 @@
     {
       "id": "krypto",
       "titel": "Krypto",
-      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden. Zuletzt berichteten wir über die erwartete Fed-Entscheidung am 9. Dezember; Details siehe Termine.",
+      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden. Die Fed-Entscheidung am 9. Dezember steht unter Termine.",
       "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
