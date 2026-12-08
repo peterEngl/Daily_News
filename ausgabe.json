@@ -1,13 +1,13 @@
 {
-  "nummer": 22,
-  "datum": "2026-12-07",
+  "nummer": 23,
+  "datum": "2026-12-08",
   "redaktionsschluss": "06:40",
   "aufmacher": {
     "ressort": "Games",
-    "titel": "Game Awards am Donnerstag: GTA VI führt mit acht Nominierungen",
-    "vorspann": "Die Gala findet am 10. Dezember in Los Angeles statt und wird auf über 40 Plattformen übertragen; Grand Theft Auto VI liegt laut Berichten bei den Nominierungen vorn.",
+    "titel": "Game Awards übermorgen: GTA VI führt mit acht Nominierungen",
+    "vorspann": "Die Gala findet am 10. Dezember in Los Angeles statt; Grand Theft Auto VI liegt laut Berichten bei den Nominierungen vorn.",
     "absaetze": [
-      "Laut Suchergebnissen steigt die Verleihung der Game Awards 2026 am Donnerstag, dem 10. Dezember, im Peacock Theater in Los Angeles. Sie wird auf mehr als 40 digitalen Plattformen übertragen, erstmals auch live über Disney+ in den USA und ausgewählten weiteren Märkten.",
+      "Laut Suchergebnissen steigt die Verleihung der Game Awards 2026 übermorgen, am Donnerstag, dem 10. Dezember, im Peacock Theater in Los Angeles. Sie soll auf mehr als 40 digitalen Plattformen übertragen werden, erstmals auch live über Disney+ in den USA und ausgewählten weiteren Märkten.",
       "Grand Theft Auto VI führt das Feld mit acht Nominierungen an, darunter Spiel des Jahres und beste Spielregie. Neu ist die Kategorie „Best User Creation“ für Mods, eigene Server und andere von der Community gebaute Inhalte. Zugesagt haben Neuvorstellungen unter anderem zu The Witcher 4, Exodus, Warframe und Guild Wars 2.",
       "Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten nicht geöffnet werden und sind inhaltlich ungeprüft."
     ],
@@ -36,7 +36,7 @@
     {
       "id": "ki",
       "titel": "Künstliche Intelligenz",
-      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden. Zuletzt berichteten wir über Forderungen von Altman und Brockman nach Grenzen für Superintelligenz.",
+      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden.",
       "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
@@ -52,8 +52,22 @@
     {
       "id": "krypto",
       "titel": "Krypto",
-      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden. Die Fed-Entscheidung am 9. Dezember steht unter Termine.",
-      "hauptartikel": null,
+      "keineMeldungen": null,
+      "hauptartikel": {
+        "dachzeile": "Marktlage",
+        "titel": "Bitcoin laut Bericht auf tiefstem Stand seit Jänner 2024",
+        "absaetze": [
+          "Laut einem Bericht von Salzburg24 vom 5. Dezember ist der Bitcoin-Kurs auf den tiefsten Stand seit Jänner 2024 gefallen und hat sich der Marke von 40.000 Dollar genähert. Als Gründe nennt der Bericht Sicherheitsbedenken, ungelöste Regulierungsfragen und Konkurrenz durch KI-Aktien.",
+          "Die gesamte Marktkapitalisierung des Kryptomarkts soll demnach unter eine Billion Dollar gefallen sein; genannt werden rund 840 Milliarden Dollar laut CoinMarketCap. Seit dem Rekordhoch im Oktober 2025 habe der Bitcoin etwa zwei Drittel an Wert verloren.",
+          "Die Angaben stützen sich auf ein Suchergebnis; der Artikel konnte nicht geöffnet werden, andere Suchtreffer nennen abweichende Kurse. Die Meldung ist daher inhaltlich ungeprüft. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
+        ],
+        "quellen": [
+          {
+            "name": "Salzburg24",
+            "url": "https://www.salzburg24.at/news/welt/bitcoin-im-freien-fall-kurs-stuerzt-auf-tiefsten-stand-seit-jaenner-2024-art-346920"
+          }
+        ]
+      },
       "artikel": [],
       "kurzmeldungen": []
     }
