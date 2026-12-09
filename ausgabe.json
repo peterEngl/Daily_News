@@ -1,24 +1,24 @@
 {
-  "nummer": 23,
-  "datum": "2026-12-08",
-  "redaktionsschluss": "06:40",
+  "nummer": 24,
+  "datum": "2026-12-09",
+  "redaktionsschluss": "06:45",
   "aufmacher": {
     "ressort": "Games",
-    "titel": "Game Awards übermorgen: GTA VI führt mit acht Nominierungen",
-    "vorspann": "Die Gala findet am 10. Dezember in Los Angeles statt; Grand Theft Auto VI liegt laut Berichten bei den Nominierungen vorn.",
+    "titel": "Game Awards morgen: GTA VI geht mit acht Nominierungen ins Rennen",
+    "vorspann": "Die Gala steigt am 10. Dezember in Los Angeles; Grand Theft Auto VI führt das Feld an.",
     "absaetze": [
-      "Laut Suchergebnissen steigt die Verleihung der Game Awards 2026 übermorgen, am Donnerstag, dem 10. Dezember, im Peacock Theater in Los Angeles. Sie soll auf mehr als 40 digitalen Plattformen übertragen werden, erstmals auch live über Disney+ in den USA und ausgewählten weiteren Märkten.",
-      "Grand Theft Auto VI führt das Feld mit acht Nominierungen an, darunter Spiel des Jahres und beste Spielregie. Neu ist die Kategorie „Best User Creation“ für Mods, eigene Server und andere von der Community gebaute Inhalte. Zugesagt haben Neuvorstellungen unter anderem zu The Witcher 4, Exodus, Warframe und Guild Wars 2.",
+      "Laut Suchergebnissen werden die Game Awards 2026 am Donnerstag, dem 10. Dezember, im Peacock Theater in Los Angeles verliehen. Grand Theft Auto VI liegt mit acht Nominierungen vorn, darunter Spiel des Jahres.",
+      "Control Resonant und Resident Evil Requiem folgen mit je sechs Nominierungen, Phantom Blade Zero mit fünf. Im Rennen um das Spiel des Jahres stehen zudem 007 First Light und The Legend of Zelda: Ocarina of Time.",
       "Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten nicht geöffnet werden und sind inhaltlich ungeprüft."
     ],
     "quellen": [
       {
-        "name": "Dexerto",
-        "url": "https://www.dexerto.com/gaming/the-game-awards-2026-3428374"
+        "name": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/"
       },
       {
-        "name": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced"
+        "name": "Hypebeast",
+        "url": "https://hypebeast.com/de/2026/11/grand-theft-auto-6-nominations-the-game-awards-2026"
       }
     ]
   },
@@ -44,8 +44,21 @@
     {
       "id": "games",
       "titel": "Games",
-      "keineMeldungen": "Weitere Meldungen finden Sie im Aufmacher.",
-      "hauptartikel": null,
+      "keineMeldungen": null,
+      "hauptartikel": {
+        "dachzeile": "Game Awards",
+        "titel": "Wer neben GTA VI um die Trophäen mitspielt",
+        "absaetze": [
+          "Laut Berichten ist Clair Obscur: Expedition 33 mit zwölf Nominierungen weiterhin Rekordhalter der Show; GTA VI erreicht heuer acht.",
+          "Nominiert wurden Spiele, die bis 20. November 2026 erhältlich waren. Die Angaben stützen sich auf Suchergebnisse und sind inhaltlich ungeprüft."
+        ],
+        "quellen": [
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/grand-theft-auto-vi-the-game-awards-2026-nominations-clair-obscur-record/"
+          }
+        ]
+      },
       "artikel": [],
       "kurzmeldungen": []
     },
@@ -54,17 +67,20 @@
       "titel": "Krypto",
       "keineMeldungen": null,
       "hauptartikel": {
-        "dachzeile": "Marktlage",
-        "titel": "Bitcoin laut Bericht auf tiefstem Stand seit Jänner 2024",
+        "dachzeile": "Fed-Entscheidung",
+        "titel": "Fed entscheidet heute Abend – Märkte erwarten laut Bericht Zinserhöhung",
         "absaetze": [
-          "Laut einem Bericht von Salzburg24 vom 5. Dezember ist der Bitcoin-Kurs auf den tiefsten Stand seit Jänner 2024 gefallen und hat sich der Marke von 40.000 Dollar genähert. Als Gründe nennt der Bericht Sicherheitsbedenken, ungelöste Regulierungsfragen und Konkurrenz durch KI-Aktien.",
-          "Die gesamte Marktkapitalisierung des Kryptomarkts soll demnach unter eine Billion Dollar gefallen sein; genannt werden rund 840 Milliarden Dollar laut CoinMarketCap. Seit dem Rekordhoch im Oktober 2025 habe der Bitcoin etwa zwei Drittel an Wert verloren.",
-          "Die Angaben stützen sich auf ein Suchergebnis; der Artikel konnte nicht geöffnet werden, andere Suchtreffer nennen abweichende Kurse. Die Meldung ist daher inhaltlich ungeprüft. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
+          "Laut einem Bericht von Cryptoticker preisen die Märkte für die heutige Fed-Sitzung eine Zinserhöhung zu rund 95 Prozent ein. Die Entscheidung wird um 20:00 Uhr Wiener Zeit erwartet.",
+          "Ein weiterer Bericht nennt für den 7. Dezember einen Bitcoin-Kurs von rund 48.300 Dollar; andere Quellen nennen abweichende Werte. Die Angaben sind inhaltlich ungeprüft, da die Artikel nicht geöffnet werden konnten. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
         ],
         "quellen": [
           {
-            "name": "Salzburg24",
-            "url": "https://www.salzburg24.at/news/welt/bitcoin-im-freien-fall-kurs-stuerzt-auf-tiefsten-stand-seit-jaenner-2024-art-346920"
+            "name": "Cryptoticker",
+            "url": "https://cryptoticker.io/de/fed-zinserhoehung-dezember-bitcoin-kurs/"
+          },
+          {
+            "name": "Cryptoticker",
+            "url": "https://cryptoticker.io/de/kryptomarkt-7-dezember-2026/"
           }
         ]
       },
