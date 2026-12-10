@@ -1,15 +1,14 @@
 {
-  "nummer": 24,
-  "datum": "2026-12-09",
-  "redaktionsschluss": "06:45",
+  "nummer": 25,
+  "datum": "2026-12-10",
+  "redaktionsschluss": "06:50",
   "aufmacher": {
     "ressort": "Games",
-    "titel": "Game Awards morgen: GTA VI geht mit acht Nominierungen ins Rennen",
-    "vorspann": "Die Gala steigt am 10. Dezember in Los Angeles; Grand Theft Auto VI führt das Feld an.",
+    "titel": "Game Awards heute Nacht: GTA VI führt mit acht Nominierungen",
+    "vorspann": "Die Gala steigt heute in Los Angeles; Gewinner liegen bei Redaktionsschluss noch nicht vor.",
     "absaetze": [
       "Laut Suchergebnissen werden die Game Awards 2026 am Donnerstag, dem 10. Dezember, im Peacock Theater in Los Angeles verliehen. Grand Theft Auto VI liegt mit acht Nominierungen vorn, darunter Spiel des Jahres.",
-      "Control Resonant und Resident Evil Requiem folgen mit je sechs Nominierungen, Phantom Blade Zero mit fünf. Im Rennen um das Spiel des Jahres stehen zudem 007 First Light und The Legend of Zelda: Ocarina of Time.",
-      "Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten nicht geöffnet werden und sind inhaltlich ungeprüft."
+      "Bei Redaktionsschluss gibt es noch keine belegten Ergebnisse. Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten nicht geöffnet werden und sind inhaltlich ungeprüft."
     ],
     "quellen": [
       {
@@ -23,10 +22,6 @@
     ]
   },
   "termine": [
-    {
-      "datum": "2026-12-09",
-      "text": "Fed-Zinsentscheidung (USA) um 20:00 Uhr Wiener Zeit, Pressekonferenz eine halbe Stunde später; laut Suchergebnissen preisen Märkte eine Zinserhöhung weitgehend ein. Wichtiger Termin für den Kryptomarkt"
-    },
     {
       "datum": "2026-12-10",
       "text": "The Game Awards 2026 im Peacock Theater, Los Angeles (Beginn 16:30 Uhr Pazifikzeit, in Wien in der Nacht auf den 11.12.)"
@@ -44,46 +39,16 @@
     {
       "id": "games",
       "titel": "Games",
-      "keineMeldungen": null,
-      "hauptartikel": {
-        "dachzeile": "Game Awards",
-        "titel": "Wer neben GTA VI um die Trophäen mitspielt",
-        "absaetze": [
-          "Laut Berichten ist Clair Obscur: Expedition 33 mit zwölf Nominierungen weiterhin Rekordhalter der Show; GTA VI erreicht heuer acht.",
-          "Nominiert wurden Spiele, die bis 20. November 2026 erhältlich waren. Die Angaben stützen sich auf Suchergebnisse und sind inhaltlich ungeprüft."
-        ],
-        "quellen": [
-          {
-            "name": "Wccftech",
-            "url": "https://wccftech.com/grand-theft-auto-vi-the-game-awards-2026-nominations-clair-obscur-record/"
-          }
-        ]
-      },
+      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden; siehe Aufmacher zu den Game Awards.",
+      "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
     },
     {
       "id": "krypto",
       "titel": "Krypto",
-      "keineMeldungen": null,
-      "hauptartikel": {
-        "dachzeile": "Fed-Entscheidung",
-        "titel": "Fed entscheidet heute Abend – Märkte erwarten laut Bericht Zinserhöhung",
-        "absaetze": [
-          "Laut einem Bericht von Cryptoticker preisen die Märkte für die heutige Fed-Sitzung eine Zinserhöhung zu rund 95 Prozent ein. Die Entscheidung wird um 20:00 Uhr Wiener Zeit erwartet.",
-          "Ein weiterer Bericht nennt für den 7. Dezember einen Bitcoin-Kurs von rund 48.300 Dollar; andere Quellen nennen abweichende Werte. Die Angaben sind inhaltlich ungeprüft, da die Artikel nicht geöffnet werden konnten. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
-        ],
-        "quellen": [
-          {
-            "name": "Cryptoticker",
-            "url": "https://cryptoticker.io/de/fed-zinserhoehung-dezember-bitcoin-kurs/"
-          },
-          {
-            "name": "Cryptoticker",
-            "url": "https://cryptoticker.io/de/kryptomarkt-7-dezember-2026/"
-          }
-        ]
-      },
+      "keineMeldungen": "Das Ergebnis der Fed-Sitzung vom 9. Dezember ließ sich in den Suchergebnissen nicht belegen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung.",
+      "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
     }
