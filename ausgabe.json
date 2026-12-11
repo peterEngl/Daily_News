@@ -1,45 +1,64 @@
 {
-  "nummer": 25,
-  "datum": "2026-12-10",
-  "redaktionsschluss": "06:50",
+  "nummer": 26,
+  "datum": "2026-12-11",
+  "redaktionsschluss": "06:40",
   "aufmacher": {
-    "ressort": "Games",
-    "titel": "Game Awards heute Nacht: GTA VI führt mit acht Nominierungen",
-    "vorspann": "Die Gala steigt heute in Los Angeles; Gewinner liegen bei Redaktionsschluss noch nicht vor.",
+    "ressort": "Krypto",
+    "titel": "Fed-Entscheidung: Bitcoin und Ether geben Gewinne laut Bericht wieder ab",
+    "vorspann": "Nach der Fed-Sitzung vom 9. Dezember berichten Medien von Kursrückgängen bei Bitcoin und Ether; Details bleiben ungeprüft.",
     "absaetze": [
-      "Laut Suchergebnissen werden die Game Awards 2026 am Donnerstag, dem 10. Dezember, im Peacock Theater in Los Angeles verliehen. Grand Theft Auto VI liegt mit acht Nominierungen vorn, darunter Spiel des Jahres.",
-      "Bei Redaktionsschluss gibt es noch keine belegten Ergebnisse. Die Angaben stützen sich auf Suchergebnisse; die Artikel selbst konnten nicht geöffnet werden und sind inhaltlich ungeprüft."
+      "Laut der Überschrift eines Berichts von The Block hat die US-Notenbank bei ihrer Sitzung am 9. Dezember die Zinsen angehoben, obwohl Präsident Trump Senkungen gefordert hatte. Bitcoin und Ether sollen danach ihre vorherigen Gewinne wieder abgegeben haben.",
+      "Vor der Entscheidung meldete Dow Jones über Morningstar, Bitcoin halte sich unter 50.000 Dollar. Die Angaben stützen sich nur auf Suchergebnisse; die Artikel selbst konnten nicht geöffnet werden und sind inhaltlich ungeprüft. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
     ],
     "quellen": [
       {
-        "name": "Video Games Chronicle",
-        "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/"
+        "name": "The Block",
+        "url": "https://theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
       },
       {
-        "name": "Hypebeast",
-        "url": "https://hypebeast.com/de/2026/11/grand-theft-auto-6-nominations-the-game-awards-2026"
+        "name": "Morningstar (Dow Jones)",
+        "url": "https://www.morningstar.com/news/dow-jones/202612091617/bitcoin-holds-below-50000-ahead-of-fed-decision"
       }
     ]
   },
-  "termine": [
-    {
-      "datum": "2026-12-10",
-      "text": "The Game Awards 2026 im Peacock Theater, Los Angeles (Beginn 16:30 Uhr Pazifikzeit, in Wien in der Nacht auf den 11.12.)"
-    }
-  ],
+  "termine": [],
   "ressorts": [
     {
       "id": "ki",
       "titel": "Künstliche Intelligenz",
-      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden.",
-      "hauptartikel": null,
+      "keineMeldungen": null,
+      "hauptartikel": {
+        "dachzeile": "Bildmodelle",
+        "titel": "Google DeepMind stellt Nano Banana 3 vor",
+        "absaetze": [
+          "Laut einer Zusammenfassung von AI Weekly hat Google DeepMind das Bildmodell Nano Banana 3 veröffentlicht. Es soll Objekte einzeln bearbeiten und Bilder in Ebenen aufteilen können.",
+          "Die Angabe stützt sich auf Suchergebnisse; der Artikel konnte nicht geöffnet werden und ist inhaltlich ungeprüft."
+        ],
+        "quellen": [
+          {
+            "name": "AI Weekly",
+            "url": "https://aiweekly.co/ai-news-today/edition/2026-12-09"
+          }
+        ]
+      },
       "artikel": [],
-      "kurzmeldungen": []
+      "kurzmeldungen": [
+        {
+          "titel": "Neuer Kontext-Standard ohne Anthropic",
+          "text": "Nvidia, Microsoft, OpenAI und Notion haben laut AI Weekly den Standard „Interoperable Context“ vorgestellt, der auf Anthropic-Standards aufbaut, aber ohne Beteiligung von Anthropic entstand. Ungeprüft.",
+          "quellen": [
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/ai-news-today/edition/2026-12-09"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "games",
       "titel": "Games",
-      "keineMeldungen": "Seit der letzten Ausgabe konnten wir keine neue, belegbare Meldung finden; siehe Aufmacher zu den Game Awards.",
+      "keineMeldungen": "Die Ergebnisse der Game Awards vom 10. Dezember ließen sich in den Suchergebnissen nicht belegen.",
       "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
@@ -47,7 +66,7 @@
     {
       "id": "krypto",
       "titel": "Krypto",
-      "keineMeldungen": "Das Ergebnis der Fed-Sitzung vom 9. Dezember ließ sich in den Suchergebnissen nicht belegen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung.",
+      "keineMeldungen": "Weitere belegbare Meldungen gibt es nicht; siehe Aufmacher. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung.",
       "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
