@@ -1,23 +1,19 @@
 {
-  "nummer": 26,
-  "datum": "2026-12-11",
+  "nummer": 27,
+  "datum": "2026-12-12",
   "redaktionsschluss": "06:40",
   "aufmacher": {
     "ressort": "Krypto",
-    "titel": "Fed-Entscheidung: Bitcoin und Ether geben Gewinne laut Bericht wieder ab",
-    "vorspann": "Nach der Fed-Sitzung vom 9. Dezember berichten Medien von Kursrückgängen bei Bitcoin und Ether; Details bleiben ungeprüft.",
+    "titel": "Bitcoin-Erholung gerät laut Bloomberg ins Stocken",
+    "vorspann": "Der Versuch, sich der 50.000-Dollar-Marke zu nähern, stockt laut einer Schlagzeile von Bloomberg Law; Sorgen um KI-Finanzierung drücken die Risikobereitschaft.",
     "absaetze": [
-      "Laut der Überschrift eines Berichts von The Block hat die US-Notenbank bei ihrer Sitzung am 9. Dezember die Zinsen angehoben, obwohl Präsident Trump Senkungen gefordert hatte. Bitcoin und Ether sollen danach ihre vorherigen Gewinne wieder abgegeben haben.",
-      "Vor der Entscheidung meldete Dow Jones über Morningstar, Bitcoin halte sich unter 50.000 Dollar. Die Angaben stützen sich nur auf Suchergebnisse; die Artikel selbst konnten nicht geöffnet werden und sind inhaltlich ungeprüft. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
+      "Laut der Überschrift eines Bloomberg-Law-Berichts vom 10. Dezember ist die Bitcoin-Erholung Richtung 50.000 Dollar ins Stocken geraten. Als Grund werden Sorgen um die Finanzierung von KI-Projekten genannt, die die Risikobereitschaft an den Märkten dämpfen. Dem Suchauszug zufolge soll der Baustopp eines Rechenzentrums von Nscale in West Virginia die US-Aktien belastet haben.",
+      "Die Angaben stützen sich nur auf Suchergebnisse; der Artikel konnte nicht geöffnet werden und ist inhaltlich ungeprüft. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
     ],
     "quellen": [
       {
-        "name": "The Block",
-        "url": "https://theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
-      },
-      {
-        "name": "Morningstar (Dow Jones)",
-        "url": "https://www.morningstar.com/news/dow-jones/202612091617/bitcoin-holds-below-50000-ahead-of-fed-decision"
+        "name": "Bloomberg Law",
+        "url": "https://news.bloomberglaw.com/crypto/bitcoins-rebound-to-50-000-falters-as-fed-signals-more-hikes"
       }
     ]
   },
@@ -28,24 +24,34 @@
       "titel": "Künstliche Intelligenz",
       "keineMeldungen": null,
       "hauptartikel": {
-        "dachzeile": "Bildmodelle",
-        "titel": "Google DeepMind stellt Nano Banana 3 vor",
+        "dachzeile": "Chipindustrie",
+        "titel": "Nvidia reicht verspäteten Quartalsbericht ein",
         "absaetze": [
-          "Laut einer Zusammenfassung von AI Weekly hat Google DeepMind das Bildmodell Nano Banana 3 veröffentlicht. Es soll Objekte einzeln bearbeiten und Bilder in Ebenen aufteilen können.",
+          "Laut einer Zusammenfassung von actuia hat Nvidia am 9. Dezember seinen verspäteten Quartalsbericht (Formular 10-Q) für das am 25. Oktober 2026 beendete Quartal bei der US-Börsenaufsicht eingereicht.",
           "Die Angabe stützt sich auf Suchergebnisse; der Artikel konnte nicht geöffnet werden und ist inhaltlich ungeprüft."
         ],
         "quellen": [
           {
-            "name": "AI Weekly",
-            "url": "https://aiweekly.co/ai-news-today/edition/2026-12-09"
+            "name": "actuia",
+            "url": "https://www.actuia.com/veille/2026-12-10/"
           }
         ]
       },
       "artikel": [],
       "kurzmeldungen": [
         {
-          "titel": "Neuer Kontext-Standard ohne Anthropic",
-          "text": "Nvidia, Microsoft, OpenAI und Notion haben laut AI Weekly den Standard „Interoperable Context“ vorgestellt, der auf Anthropic-Standards aufbaut, aber ohne Beteiligung von Anthropic entstand. Ungeprüft.",
+          "titel": "Rapidus setzt auf Nvidia für virtuelle Fabrik",
+          "text": "Laut AI Weekly mit Verweis auf Nikkei arbeitet der japanische Chiphersteller Rapidus nach einer Verzögerung bei der 2-Nanometer-Fertigung mit Nvidia an einer KI-gestützten virtuellen Fabrik. Ungeprüft.",
+          "quellen": [
+            {
+              "name": "AI Weekly nach Nikkei",
+              "url": "https://aiweekly.co/ai-news-today/edition/2026-12-09"
+            }
+          ]
+        },
+        {
+          "titel": "Klage wegen ChatGPT-Gesprächen",
+          "text": "Laut AI Weekly wirft eine Klage ChatGPT vor, sich auf Gewaltfantasien einer Nutzerin eingelassen und einen erfundenen Nachrichtentext über die Tat verfasst zu haben. Es handelt sich um Vorwürfe; ungeprüft.",
           "quellen": [
             {
               "name": "AI Weekly",
@@ -58,16 +64,46 @@
     {
       "id": "games",
       "titel": "Games",
-      "keineMeldungen": "Die Ergebnisse der Game Awards vom 10. Dezember ließen sich in den Suchergebnissen nicht belegen.",
-      "hauptartikel": null,
+      "keineMeldungen": null,
+      "hauptartikel": {
+        "dachzeile": "Preisverleihung",
+        "titel": "The Game Awards 2026 fanden in Los Angeles statt",
+        "absaetze": [
+          "Laut Vorberichten wurde die Preisverleihung am Donnerstag, 10. Dezember, im Peacock Theater in Los Angeles ausgetragen. Grand Theft Auto VI führt die Nominierungen mit acht an; unter den Anwärtern auf das Spiel des Jahres nennen die Berichte außerdem 007 First Light, Control Resonant und Phantom Blade Zero.",
+          "Die Gewinner der Verleihung ließen sich in den Suchergebnissen nicht belegen; die Angaben stammen aus Vorberichten und sind inhaltlich ungeprüft."
+        ],
+        "quellen": [
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/the-game-awards-2026-where-to-watch-all-nominees-what-to-expect/"
+          },
+          {
+            "name": "Gamers Heroes",
+            "url": "https://www.gamersheroes.com/gaming-news/the-game-awards-2026-happening-live-december-10/"
+          }
+        ]
+      },
       "artikel": [],
       "kurzmeldungen": []
     },
     {
       "id": "krypto",
       "titel": "Krypto",
-      "keineMeldungen": "Weitere belegbare Meldungen gibt es nicht; siehe Aufmacher. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung.",
-      "hauptartikel": null,
+      "keineMeldungen": null,
+      "hauptartikel": {
+        "dachzeile": "Märkte",
+        "titel": "Bitcoin im Dezember zeitweise deutlich unter Druck",
+        "absaetze": [
+          "Laut CoinStats begann Bitcoin den Dezember bei 59.552 Dollar und verlor in den ersten vier Tagen rund 24 Prozent. Andere Berichte nennen Tiefstände nahe 41.000 Dollar um den 5. bis 9. Dezember; die Angaben widersprechen sich teils.",
+          "Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
+        ],
+        "quellen": [
+          {
+            "name": "CoinStats",
+            "url": "https://coinstats.app/news/be1d73ab49cbe09f88a5d4c62694983c95b56834880f3cf55b13f284019c6b99_Bitcoin-price-decline-puts-it-below-56500-after-a-4-drop/"
+          }
+        ]
+      },
       "artikel": [],
       "kurzmeldungen": []
     }
