@@ -1,19 +1,23 @@
 {
-  "nummer": 27,
-  "datum": "2026-12-12",
-  "redaktionsschluss": "06:40",
+  "nummer": 28,
+  "datum": "2026-12-13",
+  "redaktionsschluss": "06:45",
   "aufmacher": {
-    "ressort": "Krypto",
-    "titel": "Bitcoin-Erholung gerät laut Bloomberg ins Stocken",
-    "vorspann": "Der Versuch, sich der 50.000-Dollar-Marke zu nähern, stockt laut einer Schlagzeile von Bloomberg Law; Sorgen um KI-Finanzierung drücken die Risikobereitschaft.",
+    "ressort": "Games",
+    "titel": "GTA VI gewinnt bei den Game Awards das Spiel des Jahres",
+    "vorspann": "Bei der Verleihung in Los Angeles ging die Hauptauszeichnung laut mehreren Berichten an Grand Theft Auto VI.",
     "absaetze": [
-      "Laut der Überschrift eines Bloomberg-Law-Berichts vom 10. Dezember ist die Bitcoin-Erholung Richtung 50.000 Dollar ins Stocken geraten. Als Grund werden Sorgen um die Finanzierung von KI-Projekten genannt, die die Risikobereitschaft an den Märkten dämpfen. Dem Suchauszug zufolge soll der Baustopp eines Rechenzentrums von Nscale in West Virginia die US-Aktien belastet haben.",
-      "Die Angaben stützen sich nur auf Suchergebnisse; der Artikel konnte nicht geöffnet werden und ist inhaltlich ungeprüft. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
+      "Laut NPR-Bericht gewann Grand Theft Auto VI bei den Game Awards am 10. Dezember in Los Angeles den Preis als Spiel des Jahres. Es ist demnach die erste Auszeichnung dieser Art für Rockstar Games. Von neun Nominierungen konnte das Spiel acht in Preise umsetzen.",
+      "Den Preis für die beste Art Direction erhielt dem Bericht zufolge stattdessen The Legend of Zelda: Ocarina of Time. Pokémon Pokopia gewann zwei Preise, IShowSpeed wurde Content Creator des Jahres. Die Angaben stammen aus Suchergebnissen; die Artikel konnten nicht geöffnet werden und sind inhaltlich ungeprüft, einzelne Quellen weichen bei den Nominierten ab."
     ],
     "quellen": [
       {
-        "name": "Bloomberg Law",
-        "url": "https://news.bloomberglaw.com/crypto/bitcoins-rebound-to-50-000-falters-as-fed-signals-more-hikes"
+        "name": "NPR",
+        "url": "https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees"
+      },
+      {
+        "name": "GosuGamers",
+        "url": "https://www.gosugamers.net/entertainment/news/79600-the-game-awards-2026-full-list-of-winners-sees-grand-theft-auto-vi-bag"
       }
     ]
   },
@@ -24,38 +28,28 @@
       "titel": "Künstliche Intelligenz",
       "keineMeldungen": null,
       "hauptartikel": {
-        "dachzeile": "Chipindustrie",
-        "titel": "Nvidia reicht verspäteten Quartalsbericht ein",
+        "dachzeile": "Cloud",
+        "titel": "Claude läuft nun auch in Rechenzentren von Kunden",
         "absaetze": [
-          "Laut einer Zusammenfassung von actuia hat Nvidia am 9. Dezember seinen verspäteten Quartalsbericht (Formular 10-Q) für das am 25. Oktober 2026 beendete Quartal bei der US-Börsenaufsicht eingereicht.",
+          "Laut einem Wochenüberblick von implicator.ai haben AWS und Anthropic am 1. Dezember Claude für den Betrieb in Rechenzentren von Kunden verfügbar gemacht, und zwar über AWS AI Factories und Amazon Bedrock.",
           "Die Angabe stützt sich auf Suchergebnisse; der Artikel konnte nicht geöffnet werden und ist inhaltlich ungeprüft."
         ],
         "quellen": [
           {
-            "name": "actuia",
-            "url": "https://www.actuia.com/veille/2026-12-10/"
+            "name": "implicator.ai",
+            "url": "https://www.implicator.ai/llm-meter-week-of-dec-5-2026/"
           }
         ]
       },
       "artikel": [],
       "kurzmeldungen": [
         {
-          "titel": "Rapidus setzt auf Nvidia für virtuelle Fabrik",
-          "text": "Laut AI Weekly mit Verweis auf Nikkei arbeitet der japanische Chiphersteller Rapidus nach einer Verzögerung bei der 2-Nanometer-Fertigung mit Nvidia an einer KI-gestützten virtuellen Fabrik. Ungeprüft.",
+          "titel": "OpenAI startet persönliche Agenten für Plus-Nutzer",
+          "text": "Laut einem Wochenrückblick von Build Fast with AI begann OpenAI am 2. Dezember, seine persönlichen Agenten namens Dots für ChatGPT-Plus-Abonnenten auszurollen. Ungeprüft.",
           "quellen": [
             {
-              "name": "AI Weekly nach Nikkei",
-              "url": "https://aiweekly.co/ai-news-today/edition/2026-12-09"
-            }
-          ]
-        },
-        {
-          "titel": "Klage wegen ChatGPT-Gesprächen",
-          "text": "Laut AI Weekly wirft eine Klage ChatGPT vor, sich auf Gewaltfantasien einer Nutzerin eingelassen und einen erfundenen Nachrichtentext über die Tat verfasst zu haben. Es handelt sich um Vorwürfe; ungeprüft.",
-          "quellen": [
-            {
-              "name": "AI Weekly",
-              "url": "https://aiweekly.co/ai-news-today/edition/2026-12-09"
+              "name": "Build Fast with AI",
+              "url": "https://www.buildfastwithai.com/blogs/ai-weekly-recap-week-06-december-2026"
             }
           ]
         }
@@ -67,19 +61,15 @@
       "keineMeldungen": null,
       "hauptartikel": {
         "dachzeile": "Preisverleihung",
-        "titel": "The Game Awards 2026 fanden in Los Angeles statt",
+        "titel": "Game Awards: Rockstar holt erstmals das Spiel des Jahres",
         "absaetze": [
-          "Laut Vorberichten wurde die Preisverleihung am Donnerstag, 10. Dezember, im Peacock Theater in Los Angeles ausgetragen. Grand Theft Auto VI führt die Nominierungen mit acht an; unter den Anwärtern auf das Spiel des Jahres nennen die Berichte außerdem 007 First Light, Control Resonant und Phantom Blade Zero.",
-          "Die Gewinner der Verleihung ließen sich in den Suchergebnissen nicht belegen; die Angaben stammen aus Vorberichten und sind inhaltlich ungeprüft."
+          "Siehe Aufmacher: Grand Theft Auto VI gewann laut NPR das Spiel des Jahres und acht von neun Nominierungen. Zu den weiteren Nominierten zählten 007 First Light, Pragmata, Resident Evil Requiem, The Legend of Zelda: Ocarina of Time und Wuthering Waves.",
+          "Ungeprüft, nur aus Suchergebnissen."
         ],
         "quellen": [
           {
-            "name": "Wccftech",
-            "url": "https://wccftech.com/the-game-awards-2026-where-to-watch-all-nominees-what-to-expect/"
-          },
-          {
-            "name": "Gamers Heroes",
-            "url": "https://www.gamersheroes.com/gaming-news/the-game-awards-2026-happening-live-december-10/"
+            "name": "NPR",
+            "url": "https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees"
           }
         ]
       },
@@ -92,15 +82,19 @@
       "keineMeldungen": null,
       "hauptartikel": {
         "dachzeile": "Märkte",
-        "titel": "Bitcoin im Dezember zeitweise deutlich unter Druck",
+        "titel": "Bitcoin nach Zinserhöhung der Fed unter Druck",
         "absaetze": [
-          "Laut CoinStats begann Bitcoin den Dezember bei 59.552 Dollar und verlor in den ersten vier Tagen rund 24 Prozent. Andere Berichte nennen Tiefstände nahe 41.000 Dollar um den 5. bis 9. Dezember; die Angaben widersprechen sich teils.",
-          "Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
+          "Laut Fortune lag Bitcoin am Morgen des 11. Dezember bei rund 46.700 Dollar, etwa 36 Prozent unter dem Wert eines Monats zuvor. Eine Zusammenfassung von Univest nennt zudem einen Rückschlag nach einer kurzzeitigen Erholung auf rund 51.100 Dollar am 9. Dezember.",
+          "Ungeprüft, nur aus Suchergebnissen; für den 12. Dezember ließ sich kein Kurs belegen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
         ],
         "quellen": [
           {
-            "name": "CoinStats",
-            "url": "https://coinstats.app/news/be1d73ab49cbe09f88a5d4c62694983c95b56834880f3cf55b13f284019c6b99_Bitcoin-price-decline-puts-it-below-56500-after-a-4-drop/"
+            "name": "Fortune",
+            "url": "https://fortune.com/article/price-of-bitcoin-12-11-2026/"
+          },
+          {
+            "name": "Univest",
+            "url": "https://univest.in/blogs/bitcoin-price-today-11-december-2026-fails-to-hold-rebound-slips-to-46000-ai-fears"
           }
         ]
       },
