@@ -1,43 +1,48 @@
 {
-  "nummer": 28,
-  "datum": "2026-12-13",
+  "nummer": 29,
+  "datum": "2026-12-14",
   "redaktionsschluss": "06:45",
   "aufmacher": {
-    "ressort": "Games",
-    "titel": "GTA VI gewinnt bei den Game Awards das Spiel des Jahres",
-    "vorspann": "Bei der Verleihung in Los Angeles ging die Hauptauszeichnung laut mehreren Berichten an Grand Theft Auto VI.",
+    "ressort": "Krypto",
+    "titel": "Bitcoin vor zehntem roten Wochenschluss in Folge",
+    "vorspann": "Nach der Zinserhöhung der Fed steht Bitcoin laut Berichten vor einer Rekordserie wöchentlicher Verluste.",
     "absaetze": [
-      "Laut NPR-Bericht gewann Grand Theft Auto VI bei den Game Awards am 10. Dezember in Los Angeles den Preis als Spiel des Jahres. Es ist demnach die erste Auszeichnung dieser Art für Rockstar Games. Von neun Nominierungen konnte das Spiel acht in Preise umsetzen.",
-      "Den Preis für die beste Art Direction erhielt dem Bericht zufolge stattdessen The Legend of Zelda: Ocarina of Time. Pokémon Pokopia gewann zwei Preise, IShowSpeed wurde Content Creator des Jahres. Die Angaben stammen aus Suchergebnissen; die Artikel konnten nicht geöffnet werden und sind inhaltlich ungeprüft, einzelne Quellen weichen bei den Nominierten ab."
+      "Laut Coinotag fehlte Bitcoin zuletzt nur noch ein Sonntagsschluss bis zur zehnten roten Wochenkerze in Folge, was dem Bericht zufolge ein Rekord wäre; als Schwelle wird ein Wert unter 46.492 Dollar genannt. Anfang Dezember war der Kurs laut Journal Arta am Wochenende bis auf rund 41.762 Dollar gefallen.",
+      "Ob der Wochenschluss tatsächlich unter der Marke lag, ließ sich nicht belegen. Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
     ],
     "quellen": [
       {
-        "name": "NPR",
-        "url": "https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees"
+        "name": "Coinotag",
+        "url": "https://en.coinotag.com/bitcoin-btc-ends-fed-hike-week-record-10th-red-candle"
       },
       {
-        "name": "GosuGamers",
-        "url": "https://www.gosugamers.net/entertainment/news/79600-the-game-awards-2026-full-list-of-winners-sees-grand-theft-auto-vi-bag"
+        "name": "Journal Arta",
+        "url": "https://journalarta.com/en/2026/12/05/bitcoin-falls-to-41762-as-weekend-crypto-losses-deepen/"
       }
     ]
   },
-  "termine": [],
+  "termine": [
+    {
+      "datum": "2026-12-22",
+      "text": "Demon Turf – Nintendo Switch 2 Edition erscheint (laut Notebookcheck)"
+    }
+  ],
   "ressorts": [
     {
       "id": "ki",
       "titel": "Künstliche Intelligenz",
       "keineMeldungen": null,
       "hauptartikel": {
-        "dachzeile": "Cloud",
-        "titel": "Claude läuft nun auch in Rechenzentren von Kunden",
+        "dachzeile": "Sicherheit",
+        "titel": "Anthropic stuft Risiko durch KI-Fehlausrichtung hoch",
         "absaetze": [
-          "Laut einem Wochenüberblick von implicator.ai haben AWS und Anthropic am 1. Dezember Claude für den Betrieb in Rechenzentren von Kunden verfügbar gemacht, und zwar über AWS AI Factories und Amazon Bedrock.",
-          "Die Angabe stützt sich auf Suchergebnisse; der Artikel konnte nicht geöffnet werden und ist inhaltlich ungeprüft."
+          "Laut MarketingProfs hat Anthropic am 10. Dezember seine Risikoeinschätzung aktualisiert: Das Risiko katastrophaler Fehlausrichtung wird nun als „niedrig“ statt „sehr niedrig“ eingestuft, das Risiko automatisierter KI-Forschung als „unsicher“. Derselbe Überblick nennt, dass das Magazin Time Anthropic-Chef Dario Amodei zur Person des Jahres 2026 gekürt hat.",
+          "Ungeprüft, nur aus Suchergebnissen. Der Artikel konnte nicht geöffnet werden."
         ],
         "quellen": [
           {
-            "name": "implicator.ai",
-            "url": "https://www.implicator.ai/llm-meter-week-of-dec-5-2026/"
+            "name": "MarketingProfs",
+            "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week"
           }
         ]
       },
@@ -74,7 +79,18 @@
         ]
       },
       "artikel": [],
-      "kurzmeldungen": []
+      "kurzmeldungen": [
+        {
+          "titel": "Switch 2: Dezember-Lineup mit Monster Hunter Wilds und Layton",
+          "text": "Laut Notebookcheck erscheinen im Dezember mehrere Spiele für die Switch 2, darunter Monster Hunter Wilds am 4. und Professor Layton and the New World of Steam am 10. Dezember. Ungeprüft.",
+          "quellen": [
+            {
+              "name": "Notebookcheck",
+              "url": "https://notebookcheck.net/Every-Nintendo-Switch-2-game-arriving-in-December-2026.1464175.0.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "krypto",
@@ -82,19 +98,15 @@
       "keineMeldungen": null,
       "hauptartikel": {
         "dachzeile": "Märkte",
-        "titel": "Bitcoin nach Zinserhöhung der Fed unter Druck",
+        "titel": "Bitcoin nach Zinserhöhung der Fed weiter unter Druck",
         "absaetze": [
-          "Laut Fortune lag Bitcoin am Morgen des 11. Dezember bei rund 46.700 Dollar, etwa 36 Prozent unter dem Wert eines Monats zuvor. Eine Zusammenfassung von Univest nennt zudem einen Rückschlag nach einer kurzzeitigen Erholung auf rund 51.100 Dollar am 9. Dezember.",
-          "Ungeprüft, nur aus Suchergebnissen; für den 12. Dezember ließ sich kein Kurs belegen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
+          "Siehe Aufmacher. Laut Cryptobriefing erholte sich Bitcoin zuletzt auf rund 47.400 Dollar, nachdem er seit Mittwoch etwa 20 Prozent verloren hatte.",
+          "Ungeprüft, nur aus Suchergebnissen. Keine Anlageberatung."
         ],
         "quellen": [
           {
-            "name": "Fortune",
-            "url": "https://fortune.com/article/price-of-bitcoin-12-11-2026/"
-          },
-          {
-            "name": "Univest",
-            "url": "https://univest.in/blogs/bitcoin-price-today-11-december-2026-fails-to-hold-rebound-slips-to-46000-ai-fears"
+            "name": "Cryptobriefing",
+            "url": "https://cryptobriefing.com/bitcoin-rebounds-47400-after-selloff/"
           }
         ]
       },
