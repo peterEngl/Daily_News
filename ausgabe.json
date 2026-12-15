@@ -1,23 +1,23 @@
 {
-  "nummer": 29,
-  "datum": "2026-12-14",
-  "redaktionsschluss": "06:45",
+  "nummer": 30,
+  "datum": "2026-12-15",
+  "redaktionsschluss": "06:41",
   "aufmacher": {
     "ressort": "Krypto",
-    "titel": "Bitcoin vor zehntem roten Wochenschluss in Folge",
-    "vorspann": "Nach der Zinserhöhung der Fed steht Bitcoin laut Berichten vor einer Rekordserie wöchentlicher Verluste.",
+    "titel": "Bitcoin beendet neunte rote Woche in Folge",
+    "vorspann": "Bitcoin verbucht laut Berichten die längste wöchentliche Verlustserie seit Jahren; ob eine zehnte folgt, ist offen.",
     "absaetze": [
-      "Laut Coinotag fehlte Bitcoin zuletzt nur noch ein Sonntagsschluss bis zur zehnten roten Wochenkerze in Folge, was dem Bericht zufolge ein Rekord wäre; als Schwelle wird ein Wert unter 46.492 Dollar genannt. Anfang Dezember war der Kurs laut Journal Arta am Wochenende bis auf rund 41.762 Dollar gefallen.",
-      "Ob der Wochenschluss tatsächlich unter der Marke lag, ließ sich nicht belegen. Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
+      "Laut Coinotag schloss Bitcoin die vorige Handelswoche mit der neunten roten Wochenkerze in Folge bei rund 46.429 Dollar. Nach Angaben von Cryptoticker hielt sich der Kurs vor dem Wochenschluss bei etwa 47.500 Dollar. Eine zehnte rote Woche in Folge wäre den Berichten zufolge ein Rekord.",
+      "Ob die laufende Woche rot endet, ist offen; die Quellen nennen leicht abweichende Schwellen, weil sie unterschiedliche Börsen und Eröffnungskurse verwenden. Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
     ],
     "quellen": [
       {
         "name": "Coinotag",
-        "url": "https://en.coinotag.com/bitcoin-btc-ends-fed-hike-week-record-10th-red-candle"
+        "url": "https://en.coinotag.com/bitcoin-btc-closes-ninth-straight-red-week-sitting-at"
       },
       {
-        "name": "Journal Arta",
-        "url": "https://journalarta.com/en/2026/12/05/bitcoin-falls-to-41762-as-weekend-crypto-losses-deepen/"
+        "name": "Cryptoticker",
+        "url": "https://cryptoticker.io/en/bitcoin-nine-losing-weeks-weekly-close-47500/"
       }
     ]
   },
@@ -31,66 +31,18 @@
     {
       "id": "ki",
       "titel": "Künstliche Intelligenz",
-      "keineMeldungen": null,
-      "hauptartikel": {
-        "dachzeile": "Sicherheit",
-        "titel": "Anthropic stuft Risiko durch KI-Fehlausrichtung hoch",
-        "absaetze": [
-          "Laut MarketingProfs hat Anthropic am 10. Dezember seine Risikoeinschätzung aktualisiert: Das Risiko katastrophaler Fehlausrichtung wird nun als „niedrig“ statt „sehr niedrig“ eingestuft, das Risiko automatisierter KI-Forschung als „unsicher“. Derselbe Überblick nennt, dass das Magazin Time Anthropic-Chef Dario Amodei zur Person des Jahres 2026 gekürt hat.",
-          "Ungeprüft, nur aus Suchergebnissen. Der Artikel konnte nicht geöffnet werden."
-        ],
-        "quellen": [
-          {
-            "name": "MarketingProfs",
-            "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week"
-          }
-        ]
-      },
+      "keineMeldungen": "Zu Künstlicher Intelligenz fand sich heute keine belegbare neue Meldung.",
+      "hauptartikel": null,
       "artikel": [],
-      "kurzmeldungen": [
-        {
-          "titel": "OpenAI startet persönliche Agenten für Plus-Nutzer",
-          "text": "Laut einem Wochenrückblick von Build Fast with AI begann OpenAI am 2. Dezember, seine persönlichen Agenten namens Dots für ChatGPT-Plus-Abonnenten auszurollen. Ungeprüft.",
-          "quellen": [
-            {
-              "name": "Build Fast with AI",
-              "url": "https://www.buildfastwithai.com/blogs/ai-weekly-recap-week-06-december-2026"
-            }
-          ]
-        }
-      ]
+      "kurzmeldungen": []
     },
     {
       "id": "games",
       "titel": "Games",
-      "keineMeldungen": null,
-      "hauptartikel": {
-        "dachzeile": "Preisverleihung",
-        "titel": "Game Awards: Rockstar holt erstmals das Spiel des Jahres",
-        "absaetze": [
-          "Siehe Aufmacher: Grand Theft Auto VI gewann laut NPR das Spiel des Jahres und acht von neun Nominierungen. Zu den weiteren Nominierten zählten 007 First Light, Pragmata, Resident Evil Requiem, The Legend of Zelda: Ocarina of Time und Wuthering Waves.",
-          "Ungeprüft, nur aus Suchergebnissen."
-        ],
-        "quellen": [
-          {
-            "name": "NPR",
-            "url": "https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees"
-          }
-        ]
-      },
+      "keineMeldungen": "Zu Games fand sich heute keine belegbare neue Meldung.",
+      "hauptartikel": null,
       "artikel": [],
-      "kurzmeldungen": [
-        {
-          "titel": "Switch 2: Dezember-Lineup mit Monster Hunter Wilds und Layton",
-          "text": "Laut Notebookcheck erscheinen im Dezember mehrere Spiele für die Switch 2, darunter Monster Hunter Wilds am 4. und Professor Layton and the New World of Steam am 10. Dezember. Ungeprüft.",
-          "quellen": [
-            {
-              "name": "Notebookcheck",
-              "url": "https://notebookcheck.net/Every-Nintendo-Switch-2-game-arriving-in-December-2026.1464175.0.html"
-            }
-          ]
-        }
-      ]
+      "kurzmeldungen": []
     },
     {
       "id": "krypto",
@@ -98,15 +50,15 @@
       "keineMeldungen": null,
       "hauptartikel": {
         "dachzeile": "Märkte",
-        "titel": "Bitcoin nach Zinserhöhung der Fed weiter unter Druck",
+        "titel": "Fed erhöht Zinsen, Bitcoin und Ether geben nach",
         "absaetze": [
-          "Siehe Aufmacher. Laut Cryptobriefing erholte sich Bitcoin zuletzt auf rund 47.400 Dollar, nachdem er seit Mittwoch etwa 20 Prozent verloren hatte.",
+          "Laut The Block gaben Bitcoin und Ether am 9. Dezember frühere Gewinne wieder ab, nachdem die US-Notenbank Fed die Zinsen erhöht hatte. Bitcoin fiel in der Stunde nach der Entscheidung um rund 3 Prozent auf etwa 49.400 Dollar, Ether um ebenfalls rund 3 Prozent auf etwa 1.470 Dollar. Dem Bericht zufolge erwarten die meisten Mitglieder des Offenmarktausschusses im kommenden Jahr zwei bis drei weitere Zinserhöhungen.",
           "Ungeprüft, nur aus Suchergebnissen. Keine Anlageberatung."
         ],
         "quellen": [
           {
-            "name": "Cryptobriefing",
-            "url": "https://cryptobriefing.com/bitcoin-rebounds-47400-after-selloff/"
+            "name": "The Block",
+            "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-for-cuts-452807"
           }
         ]
       },
