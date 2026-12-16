@@ -1,27 +1,31 @@
 {
-  "nummer": 30,
-  "datum": "2026-12-15",
-  "redaktionsschluss": "06:41",
+  "nummer": 31,
+  "datum": "2026-12-16",
+  "redaktionsschluss": "06:45",
   "aufmacher": {
-    "ressort": "Krypto",
-    "titel": "Bitcoin beendet neunte rote Woche in Folge",
-    "vorspann": "Bitcoin verbucht laut Berichten die längste wöchentliche Verlustserie seit Jahren; ob eine zehnte folgt, ist offen.",
+    "ressort": "Games",
+    "titel": "GTA VI räumt bei den Game Awards ab",
+    "vorspann": "Grand Theft Auto VI wurde bei The Game Awards 2026 zum Spiel des Jahres gekürt und gewann insgesamt acht Preise.",
     "absaetze": [
-      "Laut Coinotag schloss Bitcoin die vorige Handelswoche mit der neunten roten Wochenkerze in Folge bei rund 46.429 Dollar. Nach Angaben von Cryptoticker hielt sich der Kurs vor dem Wochenschluss bei etwa 47.500 Dollar. Eine zehnte rote Woche in Folge wäre den Berichten zufolge ein Rekord.",
-      "Ob die laufende Woche rot endet, ist offen; die Quellen nennen leicht abweichende Schwellen, weil sie unterschiedliche Börsen und Eröffnungskurse verwenden. Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
+      "Laut Video Games Chronicle gewann Grand Theft Auto VI bei der Preisverleihung am 10. Dezember 2026 in Los Angeles die Auszeichnung als Spiel des Jahres sowie sieben weitere Preise, darunter Regie, Erzählung und Musik. Zu den weiteren Nominierten zählten 007 First Light, Control Resonant, Phantom Blade Zero und Resident Evil Requiem.",
+      "Die Meldung stammt aus Suchergebnissen; einzelne Listen anderer Seiten weichen in Details ab. Ungeprüft, nur aus Suchergebnissen."
     ],
     "quellen": [
       {
-        "name": "Coinotag",
-        "url": "https://en.coinotag.com/bitcoin-btc-closes-ninth-straight-red-week-sitting-at"
-      },
-      {
-        "name": "Cryptoticker",
-        "url": "https://cryptoticker.io/en/bitcoin-nine-losing-weeks-weekly-close-47500/"
+        "name": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners/"
       }
     ]
   },
   "termine": [
+    {
+      "datum": "2026-12-16",
+      "text": "USA: Erzeugerpreise (PPI) werden veröffentlicht, laut Vorschau von Marktbeobachtern"
+    },
+    {
+      "datum": "2026-12-17",
+      "text": "Zinsentscheidung der Europäischen Zentralbank, laut Vorschau von Marktbeobachtern"
+    },
     {
       "datum": "2026-12-22",
       "text": "Demon Turf – Nintendo Switch 2 Edition erscheint (laut Notebookcheck)"
@@ -39,8 +43,21 @@
     {
       "id": "games",
       "titel": "Games",
-      "keineMeldungen": "Zu Games fand sich heute keine belegbare neue Meldung.",
-      "hauptartikel": null,
+      "keineMeldungen": null,
+      "hauptartikel": {
+        "dachzeile": "Auszeichnungen",
+        "titel": "Game Awards 2026: GTA VI holt acht Trophäen",
+        "absaetze": [
+          "Nach Angaben von Video Games Chronicle ging der Hauptpreis der Game Awards 2026 an Grand Theft Auto VI. Das Spiel gewann acht seiner neun Nominierungen, darunter Best Game Direction, Best Narrative und Player's Voice; nur die Kategorie Art Direction ging an ein anderes Spiel.",
+          "Ungeprüft, nur aus Suchergebnissen."
+        ],
+        "quellen": [
+          {
+            "name": "Video Games Chronicle",
+            "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners/"
+          }
+        ]
+      },
       "artikel": [],
       "kurzmeldungen": []
     },
@@ -50,15 +67,15 @@
       "keineMeldungen": null,
       "hauptartikel": {
         "dachzeile": "Märkte",
-        "titel": "Fed erhöht Zinsen, Bitcoin und Ether geben nach",
+        "titel": "Bitcoin erholt sich über 48.000 Dollar",
         "absaetze": [
-          "Laut The Block gaben Bitcoin und Ether am 9. Dezember frühere Gewinne wieder ab, nachdem die US-Notenbank Fed die Zinsen erhöht hatte. Bitcoin fiel in der Stunde nach der Entscheidung um rund 3 Prozent auf etwa 49.400 Dollar, Ether um ebenfalls rund 3 Prozent auf etwa 1.470 Dollar. Dem Bericht zufolge erwarten die meisten Mitglieder des Offenmarktausschusses im kommenden Jahr zwei bis drei weitere Zinserhöhungen.",
-          "Ungeprüft, nur aus Suchergebnissen. Keine Anlageberatung."
+          "Laut Cryptoticker stieg Bitcoin am Samstag, dem 12. Dezember, wieder über 48.000 Dollar und lag damit gut 5 Prozent über dem Tief vom Donnerstag. Ether legte demnach um 2,0 Prozent auf 1.468 Dollar zu, die Stimmung bleibe in der Zone extremer Angst. Der Artikel warnt außerdem vor Hebelprodukten.",
+          "Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
         ],
         "quellen": [
           {
-            "name": "The Block",
-            "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-for-cuts-452807"
+            "name": "Cryptoticker",
+            "url": "https://cryptoticker.io/de/bitcoin-erholung-krypto-news-48000-dollar/"
           }
         ]
       },
