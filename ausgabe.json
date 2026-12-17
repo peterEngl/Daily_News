@@ -1,30 +1,30 @@
 {
-  "nummer": 31,
-  "datum": "2026-12-16",
-  "redaktionsschluss": "06:45",
+  "nummer": 32,
+  "datum": "2026-12-17",
+  "redaktionsschluss": "06:50",
   "aufmacher": {
     "ressort": "Games",
-    "titel": "GTA VI räumt bei den Game Awards ab",
-    "vorspann": "Grand Theft Auto VI wurde bei The Game Awards 2026 zum Spiel des Jahres gekürt und gewann insgesamt acht Preise.",
+    "titel": "Path of Exile 2 erscheint in Version 1.0 mit den letzten Akten",
+    "vorspann": "Das Rollenspiel Path of Exile 2 hat den Vollstart erreicht und schließt die Kampagne mit zwei neuen Akten ab.",
     "absaetze": [
-      "Laut Video Games Chronicle gewann Grand Theft Auto VI bei der Preisverleihung am 10. Dezember 2026 in Los Angeles die Auszeichnung als Spiel des Jahres sowie sieben weitere Preise, darunter Regie, Erzählung und Musik. Zu den weiteren Nominierten zählten 007 First Light, Control Resonant, Phantom Blade Zero und Resident Evil Requiem.",
-      "Die Meldung stammt aus Suchergebnissen; einzelne Listen anderer Seiten weichen in Details ab. Ungeprüft, nur aus Suchergebnissen."
+      "Laut KeenGamer ergänzt Version 1.0 die Akte 5 und 6 und führt die Geschichte nach Oriath zurück. Die bisherigen Zwischenakte (Interludes) entfallen demnach, ihre Inhalte wandern an andere Stellen im Spiel.",
+      "Die Patchnotes sind sehr umfangreich; Details weichen zwischen den Quellen leicht ab. Ungeprüft, nur aus Suchergebnissen."
     ],
     "quellen": [
       {
-        "name": "Video Games Chronicle",
-        "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners/"
+        "name": "KeenGamer",
+        "url": "https://www.keengamer.com/articles/guides/path-of-exile-2-poe-2-1-0-patch-notes-all-major-changes/"
+      },
+      {
+        "name": "DSOGaming",
+        "url": "https://www.dsogaming.com/patches/path-of-exile-2s-patch-1-0-0-detailed-featuring-over-1500-tweaks-fixes-and-changes/"
       }
     ]
   },
   "termine": [
     {
-      "datum": "2026-12-16",
-      "text": "USA: Erzeugerpreise (PPI) werden veröffentlicht, laut Vorschau von Marktbeobachtern"
-    },
-    {
       "datum": "2026-12-17",
-      "text": "Zinsentscheidung der Europäischen Zentralbank, laut Vorschau von Marktbeobachtern"
+      "text": "Zinsentscheidung der Europäischen Zentralbank; laut Cryptoticker wird eine Erhöhung auf 2,75 Prozent erwartet"
     },
     {
       "datum": "2026-12-22",
@@ -45,16 +45,16 @@
       "titel": "Games",
       "keineMeldungen": null,
       "hauptartikel": {
-        "dachzeile": "Auszeichnungen",
-        "titel": "Game Awards 2026: GTA VI holt acht Trophäen",
+        "dachzeile": "Ankündigung",
+        "titel": "Spyro: A Realm Beyond erscheint am 2. April 2027",
         "absaetze": [
-          "Nach Angaben von Video Games Chronicle ging der Hauptpreis der Game Awards 2026 an Grand Theft Auto VI. Das Spiel gewann acht seiner neun Nominierungen, darunter Best Game Direction, Best Narrative und Player's Voice; nur die Kategorie Art Direction ging an ein anderes Spiel.",
-          "Ungeprüft, nur aus Suchergebnissen."
+          "Laut Video Games Chronicle steht der Starttermin für das neue Spyro-Spiel von Toys for Bob fest: Es soll am 2. April 2027 erscheinen. Gleichzeitig wurde erstmals Gameplay gezeigt.",
+          "Ein Bericht nennt abweichend den 4. April; die offiziellen Angaben nennen laut Suchergebnissen den 2. April. Ungeprüft, nur aus Suchergebnissen."
         ],
         "quellen": [
           {
             "name": "Video Games Chronicle",
-            "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners/"
+            "url": "https://videogameschronicle.com/news/spyro-a-realm-beyond-gameplay-shown-for-the-first-time-as-release-date-also-confirmed"
           }
         ]
       },
@@ -67,15 +67,15 @@
       "keineMeldungen": null,
       "hauptartikel": {
         "dachzeile": "Märkte",
-        "titel": "Bitcoin erholt sich über 48.000 Dollar",
+        "titel": "EZB entscheidet heute über den Leitzins – was das für Bitcoin heißen könnte",
         "absaetze": [
-          "Laut Cryptoticker stieg Bitcoin am Samstag, dem 12. Dezember, wieder über 48.000 Dollar und lag damit gut 5 Prozent über dem Tief vom Donnerstag. Ether legte demnach um 2,0 Prozent auf 1.468 Dollar zu, die Stimmung bleibe in der Zone extremer Angst. Der Artikel warnt außerdem vor Hebelprodukten.",
+          "Laut Cryptoticker entscheidet die Europäische Zentralbank am 17. Dezember über den Leitzins; erwartet wird eine Erhöhung auf 2,75 Prozent. Das Portal verweist auf frühere Reaktionen des Bitcoin-Kurses von etwa 1,4 Prozent in beide Richtungen.",
           "Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
         ],
         "quellen": [
           {
             "name": "Cryptoticker",
-            "url": "https://cryptoticker.io/de/bitcoin-erholung-krypto-news-48000-dollar/"
+            "url": "https://cryptoticker.io/de/ezb-zinserhoehung-dezember-krypto/"
           }
         ]
       },
