@@ -1,31 +1,31 @@
 {
-  "nummer": 32,
-  "datum": "2026-12-17",
-  "redaktionsschluss": "06:50",
+  "nummer": 33,
+  "datum": "2026-12-18",
+  "redaktionsschluss": "06:40",
   "aufmacher": {
-    "ressort": "Games",
-    "titel": "Path of Exile 2 erscheint in Version 1.0 mit den letzten Akten",
-    "vorspann": "Das Rollenspiel Path of Exile 2 hat den Vollstart erreicht und schließt die Kampagne mit zwei neuen Akten ab.",
+    "ressort": "Krypto",
+    "titel": "Bitcoin erholt sich auf rund 45.800 US-Dollar, EZB-Entscheidung im Fokus",
+    "vorspann": "Der Bitcoin-Kurs hat sich nach einem Tagestief zuletzt erholt; Anleger blickten auf die Zinsentscheidung der EZB.",
     "absaetze": [
-      "Laut KeenGamer ergänzt Version 1.0 die Akte 5 und 6 und führt die Geschichte nach Oriath zurück. Die bisherigen Zwischenakte (Interludes) entfallen demnach, ihre Inhalte wandern an andere Stellen im Spiel.",
-      "Die Patchnotes sind sehr umfangreich; Details weichen zwischen den Quellen leicht ab. Ungeprüft, nur aus Suchergebnissen."
+      "Laut FinanceFeeds stieg Bitcoin am 15. Dezember von einem Tief bei 43.655 US-Dollar auf rund 45.800 US-Dollar. Forklog meldete zuvor einen Rückgang unter 44.000 US-Dollar bei einem starken Dollar.",
+      "Die EZB hat am 17. Dezember über die Leitzinsen beraten; erwartet wurde eine Anhebung. Das Ergebnis ließ sich in den Suchergebnissen nicht belegen. Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
     ],
     "quellen": [
       {
-        "name": "KeenGamer",
-        "url": "https://www.keengamer.com/articles/guides/path-of-exile-2-poe-2-1-0-patch-notes-all-major-changes/"
+        "name": "FinanceFeeds",
+        "url": "https://financefeeds.com/bitcoin-price-45800-tuesday-rebounds-from-43655-low-after-ppi-bull-51000-bear-41000/"
       },
       {
-        "name": "DSOGaming",
-        "url": "https://www.dsogaming.com/patches/path-of-exile-2s-patch-1-0-0-detailed-featuring-over-1500-tweaks-fixes-and-changes/"
+        "name": "Forklog",
+        "url": "https://forklog.com/en/bitcoin-falls-below-44000-amid-dollar-strength"
+      },
+      {
+        "name": "cash-online",
+        "url": "https://www.cash-online.de/a/ezb-zinsentscheid-im-dezember-nagel-bringt-weitere-zinserhoehung-ins-spiel-733051/"
       }
     ]
   },
   "termine": [
-    {
-      "datum": "2026-12-17",
-      "text": "Zinsentscheidung der Europäischen Zentralbank; laut Cryptoticker wird eine Erhöhung auf 2,75 Prozent erwartet"
-    },
     {
       "datum": "2026-12-22",
       "text": "Demon Turf – Nintendo Switch 2 Edition erscheint (laut Notebookcheck)"
@@ -35,50 +35,37 @@
     {
       "id": "ki",
       "titel": "Künstliche Intelligenz",
-      "keineMeldungen": "Zu Künstlicher Intelligenz fand sich heute keine belegbare neue Meldung.",
-      "hauptartikel": null,
+      "keineMeldungen": null,
+      "hauptartikel": {
+        "dachzeile": "Modelle",
+        "titel": "OpenAI stellt laut Briefing GPT-6.3 Astra vor",
+        "absaetze": [
+          "Laut einem KI-Nachrichtenbriefing von ToolNavs hat OpenAI am 12. Dezember GPT-6.3 Astra vorgestellt, das erstmals Bewegung und Ton direkt wahrnehmen soll. Dasselbe Briefing nennt eine angehobene Risikostufe bei Anthropic.",
+          "Ungeprüft, nur aus Suchergebnissen; die Meldung stammt von einem Aggregator und liegt vor dem üblichen 24-Stunden-Fenster."
+        ],
+        "quellen": [
+          {
+            "name": "ToolNavs",
+            "url": "https://toolnavs.com/de/article/4222-ki-nachrichtenbriefing-12-dezember-gpt-63-astra-startet-anthropic-hebt-risikostu"
+          }
+        ]
+      },
       "artikel": [],
       "kurzmeldungen": []
     },
     {
       "id": "games",
       "titel": "Games",
-      "keineMeldungen": null,
-      "hauptartikel": {
-        "dachzeile": "Ankündigung",
-        "titel": "Spyro: A Realm Beyond erscheint am 2. April 2027",
-        "absaetze": [
-          "Laut Video Games Chronicle steht der Starttermin für das neue Spyro-Spiel von Toys for Bob fest: Es soll am 2. April 2027 erscheinen. Gleichzeitig wurde erstmals Gameplay gezeigt.",
-          "Ein Bericht nennt abweichend den 4. April; die offiziellen Angaben nennen laut Suchergebnissen den 2. April. Ungeprüft, nur aus Suchergebnissen."
-        ],
-        "quellen": [
-          {
-            "name": "Video Games Chronicle",
-            "url": "https://videogameschronicle.com/news/spyro-a-realm-beyond-gameplay-shown-for-the-first-time-as-release-date-also-confirmed"
-          }
-        ]
-      },
+      "keineMeldungen": "Zu Games fand sich heute keine belegbare neue Meldung.",
+      "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
     },
     {
       "id": "krypto",
       "titel": "Krypto",
-      "keineMeldungen": null,
-      "hauptartikel": {
-        "dachzeile": "Märkte",
-        "titel": "EZB entscheidet heute über den Leitzins – was das für Bitcoin heißen könnte",
-        "absaetze": [
-          "Laut Cryptoticker entscheidet die Europäische Zentralbank am 17. Dezember über den Leitzins; erwartet wird eine Erhöhung auf 2,75 Prozent. Das Portal verweist auf frühere Reaktionen des Bitcoin-Kurses von etwa 1,4 Prozent in beide Richtungen.",
-          "Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
-        ],
-        "quellen": [
-          {
-            "name": "Cryptoticker",
-            "url": "https://cryptoticker.io/de/ezb-zinserhoehung-dezember-krypto/"
-          }
-        ]
-      },
+      "keineMeldungen": "Die wichtigste Krypto-Meldung des Tages steht im Aufmacher.",
+      "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
     }
