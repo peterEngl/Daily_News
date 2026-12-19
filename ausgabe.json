@@ -1,27 +1,27 @@
 {
-  "nummer": 33,
-  "datum": "2026-12-18",
+  "nummer": 34,
+  "datum": "2026-12-19",
   "redaktionsschluss": "06:40",
   "aufmacher": {
     "ressort": "Krypto",
-    "titel": "Bitcoin erholt sich auf rund 45.800 US-Dollar, EZB-Entscheidung im Fokus",
-    "vorspann": "Der Bitcoin-Kurs hat sich nach einem Tagestief zuletzt erholt; Anleger blickten auf die Zinsentscheidung der EZB.",
+    "titel": "Bitcoin bleibt bei rund 44.800 US-Dollar, Spot-ETFs verzeichnen sechsten Abflusstag in Folge",
+    "vorspann": "Nach der Zinserhöhung der Bank of Japan auf 1,5 Prozent bewegt sich der Bitcoin-Kurs seitlich; US-Bitcoin-ETFs verlieren weiter Gelder.",
     "absaetze": [
-      "Laut FinanceFeeds stieg Bitcoin am 15. Dezember von einem Tief bei 43.655 US-Dollar auf rund 45.800 US-Dollar. Forklog meldete zuvor einen Rückgang unter 44.000 US-Dollar bei einem starken Dollar.",
-      "Die EZB hat am 17. Dezember über die Leitzinsen beraten; erwartet wurde eine Anhebung. Das Ergebnis ließ sich in den Suchergebnissen nicht belegen. Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
+      "Laut aktiencheck.de lag Bitcoin am Morgen des 18. Dezember bei rund 44.800 US-Dollar. Die Bank of Japan hat ihren Leitzins von 1,25 auf 1,5 Prozent angehoben; die US-Spot-Bitcoin-ETFs verzeichneten demnach den sechsten Abflusstag in Folge.",
+      "Weitere Quellen nennen für den 18. Dezember Kurse zwischen etwa 44.200 und 44.900 US-Dollar, je nach Uhrzeit und Handelsplatz. Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
     ],
     "quellen": [
       {
-        "name": "FinanceFeeds",
-        "url": "https://financefeeds.com/bitcoin-price-45800-tuesday-rebounds-from-43655-low-after-ppi-bull-51000-bear-41000/"
+        "name": "aktiencheck.de",
+        "url": "https://aktiencheck.de/artikel/bitcoin-kurs-bank-of-japan-1-5-prozent-etf-abfluesse-sechster-tag-18-dezember"
       },
       {
-        "name": "Forklog",
-        "url": "https://forklog.com/en/bitcoin-falls-below-44000-amid-dollar-strength"
+        "name": "Fortune",
+        "url": "https://fortune.com/article/price-of-bitcoin-12-18-2026/"
       },
       {
-        "name": "cash-online",
-        "url": "https://www.cash-online.de/a/ezb-zinsentscheid-im-dezember-nagel-bringt-weitere-zinserhoehung-ins-spiel-733051/"
+        "name": "Admiral Markets",
+        "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-18-december-2026"
       }
     ]
   },
@@ -38,15 +38,15 @@
       "keineMeldungen": null,
       "hauptartikel": {
         "dachzeile": "Modelle",
-        "titel": "OpenAI stellt laut Briefing GPT-6.3 Astra vor",
+        "titel": "OpenAI-Modell GPT-6.3 Astra: Berichte nennen Audio- und Videoeingabe",
         "absaetze": [
-          "Laut einem KI-Nachrichtenbriefing von ToolNavs hat OpenAI am 12. Dezember GPT-6.3 Astra vorgestellt, das erstmals Bewegung und Ton direkt wahrnehmen soll. Dasselbe Briefing nennt eine angehobene Risikostufe bei Anthropic.",
-          "Ungeprüft, nur aus Suchergebnissen; die Meldung stammt von einem Aggregator und liegt vor dem üblichen 24-Stunden-Fenster."
+          "Laut einem Überblick von Goremy hat OpenAI sein Modell GPT-6.3 Astra vorgestellt, das Audio und Video direkt aufnehmen soll. Genannt werden außerdem ein Dauermodus für bis zu 24 Stunden und eine dreifache Nutzungsmenge für zahlende Nutzer.",
+          "Ungeprüft, nur aus Suchergebnissen; die Quelle ist ein Aggregator, die Angaben sollten bei OpenAI nachgeprüft werden."
         ],
         "quellen": [
           {
-            "name": "ToolNavs",
-            "url": "https://toolnavs.com/de/article/4222-ki-nachrichtenbriefing-12-dezember-gpt-63-astra-startet-anthropic-hebt-risikostu"
+            "name": "Goremy",
+            "url": "https://goremy.ai/blog/articles/ai-news-this-week-2026-12-17"
           }
         ]
       },
@@ -56,8 +56,25 @@
     {
       "id": "games",
       "titel": "Games",
-      "keineMeldungen": "Zu Games fand sich heute keine belegbare neue Meldung.",
-      "hauptartikel": null,
+      "keineMeldungen": null,
+      "hauptartikel": {
+        "dachzeile": "Release",
+        "titel": "Metro 2039 erscheint am 4. Februar 2027",
+        "absaetze": [
+          "Bei den Game Awards 2026 haben 4A Games und Deep Silver den Starttermin von Metro 2039 mit einem neuen Trailer bekanntgegeben: 4. Februar 2027 für PlayStation 5, Xbox Series X|S und PC.",
+          "In einigen Regionen, darunter Australien und Neuseeland, folgt der Start laut Entwickler einen Tag später. Ob das Spiel am ersten Tag im Xbox Game Pass erscheint, ist laut Gaming Bible offen."
+        ],
+        "quellen": [
+          {
+            "name": "Gaming Bible",
+            "url": "https://www.gamingbible.com/news/metro-2039-release-date-platforms-editions-game-pass-712043-20261216"
+          },
+          {
+            "name": "Output Lag",
+            "url": "https://outputlag.com/news/metro-2039-launches-february-4-2027-on-ps5-xbox-and-pc-dated-at-the-game-awards-2026/"
+          }
+        ]
+      },
       "artikel": [],
       "kurzmeldungen": []
     },
