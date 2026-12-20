@@ -1,31 +1,31 @@
 {
-  "nummer": 34,
-  "datum": "2026-12-19",
+  "nummer": 35,
+  "datum": "2026-12-20",
   "redaktionsschluss": "06:40",
   "aufmacher": {
     "ressort": "Krypto",
-    "titel": "Bitcoin bleibt bei rund 44.800 US-Dollar, Spot-ETFs verzeichnen sechsten Abflusstag in Folge",
-    "vorspann": "Nach der Zinserhöhung der Bank of Japan auf 1,5 Prozent bewegt sich der Bitcoin-Kurs seitlich; US-Bitcoin-ETFs verlieren weiter Gelder.",
+    "titel": "Bitcoin notiert Mitte Dezember weiter bei rund 44.000 US-Dollar",
+    "vorspann": "Der Bitcoin-Kurs hat sich in der Woche bis zum 17. Dezember kaum von der Stelle bewegt; belastbare Zahlen für den 19. Dezember liegen nicht vor.",
     "absaetze": [
-      "Laut aktiencheck.de lag Bitcoin am Morgen des 18. Dezember bei rund 44.800 US-Dollar. Die Bank of Japan hat ihren Leitzins von 1,25 auf 1,5 Prozent angehoben; die US-Spot-Bitcoin-ETFs verzeichneten demnach den sechsten Abflusstag in Folge.",
-      "Weitere Quellen nennen für den 18. Dezember Kurse zwischen etwa 44.200 und 44.900 US-Dollar, je nach Uhrzeit und Handelsplatz. Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
+      "Laut dem Kurstracker von Fortune lag Bitcoin am 16. Dezember bei rund 43.957 US-Dollar; der Eintrag für den 17. Dezember nennt denselben Wert. Eine andere Seite nennt für den 14. Dezember rund 46.700 US-Dollar nach einem Tagesminus von 2,6 Prozent.",
+      "Für den 19. und 20. Dezember konnte keine verlässliche Kursangabe gefunden werden. Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
     ],
     "quellen": [
       {
-        "name": "aktiencheck.de",
-        "url": "https://aktiencheck.de/artikel/bitcoin-kurs-bank-of-japan-1-5-prozent-etf-abfluesse-sechster-tag-18-dezember"
-      },
-      {
         "name": "Fortune",
-        "url": "https://fortune.com/article/price-of-bitcoin-12-18-2026/"
+        "url": "https://fortune.com/article/price-of-bitcoin-12-17-2026/"
       },
       {
-        "name": "Admiral Markets",
-        "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-18-december-2026"
+        "name": "Fortune (16. Dezember)",
+        "url": "https://fortune.com/article/price-of-bitcoin-12-16-2026/"
       }
     ]
   },
   "termine": [
+    {
+      "datum": "2026-12-20",
+      "text": "Jump Festa (Makuhari Messe, Chiba) läuft laut Gematsu bis heute"
+    },
     {
       "datum": "2026-12-22",
       "text": "Demon Turf – Nintendo Switch 2 Edition erscheint (laut Notebookcheck)"
@@ -35,21 +35,8 @@
     {
       "id": "ki",
       "titel": "Künstliche Intelligenz",
-      "keineMeldungen": null,
-      "hauptartikel": {
-        "dachzeile": "Modelle",
-        "titel": "OpenAI-Modell GPT-6.3 Astra: Berichte nennen Audio- und Videoeingabe",
-        "absaetze": [
-          "Laut einem Überblick von Goremy hat OpenAI sein Modell GPT-6.3 Astra vorgestellt, das Audio und Video direkt aufnehmen soll. Genannt werden außerdem ein Dauermodus für bis zu 24 Stunden und eine dreifache Nutzungsmenge für zahlende Nutzer.",
-          "Ungeprüft, nur aus Suchergebnissen; die Quelle ist ein Aggregator, die Angaben sollten bei OpenAI nachgeprüft werden."
-        ],
-        "quellen": [
-          {
-            "name": "Goremy",
-            "url": "https://goremy.ai/blog/articles/ai-news-this-week-2026-12-17"
-          }
-        ]
-      },
+      "keineMeldungen": "Zu den letzten 24 Stunden wurde keine belegbare KI-Meldung gefunden.",
+      "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
     },
@@ -58,20 +45,16 @@
       "titel": "Games",
       "keineMeldungen": null,
       "hauptartikel": {
-        "dachzeile": "Release",
-        "titel": "Metro 2039 erscheint am 4. Februar 2027",
+        "dachzeile": "Messe",
+        "titel": "Jump Festa 2027 in Chiba: Spielehersteller zeigen sich",
         "absaetze": [
-          "Bei den Game Awards 2026 haben 4A Games und Deep Silver den Starttermin von Metro 2039 mit einem neuen Trailer bekanntgegeben: 4. Februar 2027 für PlayStation 5, Xbox Series X|S und PC.",
-          "In einigen Regionen, darunter Australien und Neuseeland, folgt der Start laut Entwickler einen Tag später. Ob das Spiel am ersten Tag im Xbox Game Pass erscheint, ist laut Gaming Bible offen."
+          "Die Anime- und Manga-Messe Jump Festa findet laut Gematsu am 19. und 20. Dezember in der Makuhari Messe in Chiba statt. Als Aussteller im Spielebereich werden unter anderem Bandai Namco Entertainment sowie die Mobilspiele BLEACH Mirrors High und Digimon UP genannt.",
+          "Ankündigungen vom Messewochenende lagen bei der Recherche noch nicht vor. Ungeprüft, nur aus Suchergebnissen."
         ],
         "quellen": [
           {
-            "name": "Gaming Bible",
-            "url": "https://www.gamingbible.com/news/metro-2039-release-date-platforms-editions-game-pass-712043-20261216"
-          },
-          {
-            "name": "Output Lag",
-            "url": "https://outputlag.com/news/metro-2039-launches-february-4-2027-on-ps5-xbox-and-pc-dated-at-the-game-awards-2026/"
+            "name": "Gematsu",
+            "url": "https://www.gematsu.com/event/jump-festa-2027/"
           }
         ]
       },
