@@ -1,34 +1,38 @@
 {
-  "nummer": 35,
-  "datum": "2026-12-20",
+  "nummer": 36,
+  "datum": "2026-12-21",
   "redaktionsschluss": "06:40",
   "aufmacher": {
     "ressort": "Krypto",
-    "titel": "Bitcoin notiert Mitte Dezember weiter bei rund 44.000 US-Dollar",
-    "vorspann": "Der Bitcoin-Kurs hat sich in der Woche bis zum 17. Dezember kaum von der Stelle bewegt; belastbare Zahlen für den 19. Dezember liegen nicht vor.",
+    "titel": "Bitcoin: Zinsangst bremst die Erholung, ruhige Feiertage erwartet",
+    "vorspann": "Nach der Zinserhöhung der Fed Anfang Dezember bleibt der Bitcoin-Kurs unter Druck; Beobachter rechnen mit ruhigerem Handel zu den Feiertagen.",
     "absaetze": [
-      "Laut dem Kurstracker von Fortune lag Bitcoin am 16. Dezember bei rund 43.957 US-Dollar; der Eintrag für den 17. Dezember nennt denselben Wert. Eine andere Seite nennt für den 14. Dezember rund 46.700 US-Dollar nach einem Tagesminus von 2,6 Prozent.",
-      "Für den 19. und 20. Dezember konnte keine verlässliche Kursangabe gefunden werden. Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
+      "Laut Börse Express müsste Bitcoin die Marke von rund 46.300 US-Dollar zurückerobern, damit die Zurückhaltung am Markt nachlässt. Cryptoticker berichtet, der Kurs habe seit der Fed-Zinserhöhung vom 9. Dezember zeitweise gut 8 Prozent verloren.",
+      "Börse Express erwartet, dass der Handel mit den Feiertagen ruhiger wird; eine nachhaltige Erholung noch im Dezember erscheint demnach unwahrscheinlich. Für den 19. und 20. Dezember fand sich keine verlässliche Kursangabe. Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
     ],
     "quellen": [
       {
-        "name": "Fortune",
-        "url": "https://fortune.com/article/price-of-bitcoin-12-17-2026/"
+        "name": "Börse Express",
+        "url": "https://www.boerse-express.com/news/articles/bitcoin-zinsangst-bremst-erholung-972766"
       },
       {
-        "name": "Fortune (16. Dezember)",
-        "url": "https://fortune.com/article/price-of-bitcoin-12-16-2026/"
+        "name": "Cryptoticker",
+        "url": "https://cryptoticker.io/de/kryptomarkt-11-dezember-2026/"
       }
     ]
   },
   "termine": [
     {
-      "datum": "2026-12-20",
-      "text": "Jump Festa (Makuhari Messe, Chiba) läuft laut Gematsu bis heute"
+      "datum": "2026-12-22",
+      "text": "Demon Turf – Nintendo Switch 2 Edition erscheint (laut Notebookcheck)"
     },
     {
       "datum": "2026-12-22",
-      "text": "Demon Turf – Nintendo Switch 2 Edition erscheint (laut Notebookcheck)"
+      "text": "DeckTerra erscheint für PC (laut Pure Xbox)"
+    },
+    {
+      "datum": "2026-12-25",
+      "text": "Xbox-Titel Abyss DX, Hypercar Racing und Pinball Jam erscheinen (laut Pure Xbox)"
     }
   ],
   "ressorts": [
@@ -45,16 +49,16 @@
       "titel": "Games",
       "keineMeldungen": null,
       "hauptartikel": {
-        "dachzeile": "Messe",
-        "titel": "Jump Festa 2027 in Chiba: Spielehersteller zeigen sich",
+        "dachzeile": "Releases",
+        "titel": "Weihnachtswoche bringt nur wenige neue Spiele",
         "absaetze": [
-          "Die Anime- und Manga-Messe Jump Festa findet laut Gematsu am 19. und 20. Dezember in der Makuhari Messe in Chiba statt. Als Aussteller im Spielebereich werden unter anderem Bandai Namco Entertainment sowie die Mobilspiele BLEACH Mirrors High und Digimon UP genannt.",
-          "Ankündigungen vom Messewochenende lagen bei der Recherche noch nicht vor. Ungeprüft, nur aus Suchergebnissen."
+          "Laut Pure Xbox erscheinen in der Woche vom 22. bis 26. Dezember nur wenige Titel. Genannt werden unter anderem DeckTerra (PC, 22. Dezember) und zu Weihnachten die Xbox-Spiele Abyss DX, Hypercar Racing und Pinball Jam.",
+          "Die Angaben stammen aus Suchergebnissen und sind ungeprüft."
         ],
         "quellen": [
           {
-            "name": "Gematsu",
-            "url": "https://www.gematsu.com/event/jump-festa-2027/"
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/features/these-games-are-coming-to-xbox-next-week-december-22-26"
           }
         ]
       },
