@@ -1,23 +1,19 @@
 {
-  "nummer": 36,
-  "datum": "2026-12-21",
+  "nummer": 37,
+  "datum": "2026-12-22",
   "redaktionsschluss": "06:40",
   "aufmacher": {
     "ressort": "Krypto",
-    "titel": "Bitcoin: Zinsangst bremst die Erholung, ruhige Feiertage erwartet",
-    "vorspann": "Nach der Zinserhöhung der Fed Anfang Dezember bleibt der Bitcoin-Kurs unter Druck; Beobachter rechnen mit ruhigerem Handel zu den Feiertagen.",
+    "titel": "Bitcoin zuletzt schwächster Wert unter den großen Kryptowährungen",
+    "vorspann": "Laut Börse Express hat Bitcoin seit Anfang Dezember deutlich stärker verloren als andere große Kryptowährungen; eine nachhaltige Erholung vor Jahresende gilt dort als eher unwahrscheinlich.",
     "absaetze": [
-      "Laut Börse Express müsste Bitcoin die Marke von rund 46.300 US-Dollar zurückerobern, damit die Zurückhaltung am Markt nachlässt. Cryptoticker berichtet, der Kurs habe seit der Fed-Zinserhöhung vom 9. Dezember zeitweise gut 8 Prozent verloren.",
-      "Börse Express erwartet, dass der Handel mit den Feiertagen ruhiger wird; eine nachhaltige Erholung noch im Dezember erscheint demnach unwahrscheinlich. Für den 19. und 20. Dezember fand sich keine verlässliche Kursangabe. Ungeprüft, nur aus Suchergebnissen. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
+      "Börse Express berichtet, Bitcoin habe seit dem 2. Dezember rund 26 Prozent an Wert eingebüßt und sei damit unter zehn untersuchten Kryptowährungen der schwächste Wert gewesen. Der Artikel stammt nach Angaben der Suchergebnisse vom 17. Dezember und ist damit nicht ganz aktuell.",
+      "Eine nachhaltige Erholung noch vor dem Jahreswechsel erscheint demnach eher unwahrscheinlich. Für den 21. und 22. Dezember fand sich keine verlässliche Kursangabe. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
     ],
     "quellen": [
       {
         "name": "Börse Express",
-        "url": "https://www.boerse-express.com/news/articles/bitcoin-zinsangst-bremst-erholung-972766"
-      },
-      {
-        "name": "Cryptoticker",
-        "url": "https://cryptoticker.io/de/kryptomarkt-11-dezember-2026/"
+        "url": "https://www.boerse-express.com/news/articles/bitcoin-underperformer-unter-den-top-kryptos-972637"
       }
     ]
   },
@@ -47,21 +43,8 @@
     {
       "id": "games",
       "titel": "Games",
-      "keineMeldungen": null,
-      "hauptartikel": {
-        "dachzeile": "Releases",
-        "titel": "Weihnachtswoche bringt nur wenige neue Spiele",
-        "absaetze": [
-          "Laut Pure Xbox erscheinen in der Woche vom 22. bis 26. Dezember nur wenige Titel. Genannt werden unter anderem DeckTerra (PC, 22. Dezember) und zu Weihnachten die Xbox-Spiele Abyss DX, Hypercar Racing und Pinball Jam.",
-          "Die Angaben stammen aus Suchergebnissen und sind ungeprüft."
-        ],
-        "quellen": [
-          {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/features/these-games-are-coming-to-xbox-next-week-december-22-26"
-          }
-        ]
-      },
+      "keineMeldungen": "Zu den letzten 24 Stunden wurde keine neue belegbare Games-Meldung gefunden. Release-Termine stehen unter „Was diese Woche ansteht“.",
+      "hauptartikel": null,
       "artikel": [],
       "kurzmeldungen": []
     },
