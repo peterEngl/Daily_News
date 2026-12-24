@@ -1,31 +1,22 @@
 {
-  "nummer": 38,
-  "datum": "2026-12-23",
+  "nummer": 39,
+  "datum": "2026-12-24",
   "redaktionsschluss": "06:40",
   "aufmacher": {
-    "ressort": "Krypto",
-    "titel": "Bitcoin fällt unter 45.000 Dollar – ETF-Abflüsse belasten",
-    "vorspann": "Laut aktien.news ist Bitcoin am Dienstag unter die Marke von 45.000 US-Dollar gefallen; als Gründe werden anhaltende ETF-Abflüsse und schwächere Marktliquidität genannt.",
+    "ressort": "Künstliche Intelligenz",
+    "titel": "Anthropic stellt Opus 5.6 und Sonnet 5.6 vor",
+    "vorspann": "Laut der Nachrichtenseite AIToolly hat Anthropic am 21. Dezember die Modelle Opus 5.6 und Sonnet 5.6 vorgestellt.",
     "absaetze": [
-      "Aktien.news berichtet, Bitcoin sei seit dem Bruch unter 50.000 Dollar zu Monatsbeginn nicht nachhaltig zurückgekommen. Die Kryptowährung steuere auf einen Jahresverlust von fast 50 Prozent zu.",
-      "Finanzen.net meldet für denselben Tag dagegen, Bitcoin halte sich über 45.000 Dollar; die Kursangaben schwanken je nach Quelle und Uhrzeit. Im Fokus stünden der PCE-Preisindex am Mittwoch und der große Optionsverfall bei Deribit am Freitag. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten. Aktuelle Kurse zeigt die Kurstafel oben. Keine Anlageberatung."
+      "Die Meldung stammt aus der Tagesübersicht von AIToolly vom 22. Dezember. Eine Bestätigung durch Anthropic selbst liegt nicht vor. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten."
     ],
     "quellen": [
       {
-        "name": "aktien.news",
-        "url": "https://www.aktien.news/bitcoin-fallt-unter-45000-dollar-etf-abflusse-belasten-den-kurs"
-      },
-      {
-        "name": "finanzen.net",
-        "url": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-haelt-sich-ueber-45-000-us-dollar-pce-daten-und-milliardenschwerer-optionsverfall-im-fokus-00-16129202"
+        "name": "AIToolly",
+        "url": "https://aitoolly.com/de/ai-news/2026-12-22"
       }
     ]
   },
   "termine": [
-    {
-      "datum": "2026-12-23",
-      "text": "USA: PCE-Preisindex wird erwartet, im Fokus der Kryptomärkte (laut finanzen.net)"
-    },
     {
       "datum": "2026-12-25",
       "text": "Deribit: Quartalsverfall von Bitcoin-Optionen, Nominalwert laut Quellen rund 9,5 bis 9,9 Mrd. US-Dollar"
@@ -41,16 +32,15 @@
       "titel": "Künstliche Intelligenz",
       "keineMeldungen": null,
       "hauptartikel": {
-        "dachzeile": "Börse und Sicherheit",
-        "titel": "Anthropic-Aktie gibt nach Nasdaq-100-Debüt nach",
+        "dachzeile": "Modelle",
+        "titel": "Mistral kündigt Nano- und Flash-Modelle der Version 5 an",
         "absaetze": [
-          "Laut Fox News ist die Aktie von Anthropic nach dem Debüt im Nasdaq 100 gefallen. Zugleich sollen OpenAI und Google neue Sicherheitsvorkehrungen für ihre KI-Modelle eingeführt haben.",
-          "Genauere Zahlen und Details nennt die Suchvorschau nicht. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten."
+          "Laut AIToolly, das sich auf den Hugging-Face-Blog beruft, hat Mistral am 17. Dezember die Modelle Mistral 5 Nano und Flash angekündigt. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten."
         ],
         "quellen": [
           {
-            "name": "Fox News",
-            "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
+            "name": "AIToolly nach Hugging Face",
+            "url": "https://aitoolly.com/de/ai-news/2026-12-18"
           }
         ]
       },
@@ -60,8 +50,24 @@
     {
       "id": "games",
       "titel": "Games",
-      "keineMeldungen": "Zu den letzten 24 Stunden wurde keine neue belegbare Games-Meldung gefunden. Release-Termine stehen unter „Was diese Woche ansteht“.",
-      "hauptartikel": null,
+      "keineMeldungen": null,
+      "hauptartikel": {
+        "dachzeile": "Xbox",
+        "titel": "Xbox bringt sieben neue Spiele in der Woche vor Weihnachten",
+        "absaetze": [
+          "Laut GPU-Portal GameGPU erscheinen zwischen dem 21. und 24. Dezember sieben neue Spiele auf Xbox. Ein weiterer Bericht nennt für den Jahresabschluss ein Programm von neun Xbox-Titeln. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten."
+        ],
+        "quellen": [
+          {
+            "name": "GameGPU",
+            "url": "https://en.gamegpu.com/news/igry/xbox-poluchit-sem-novykh-igr-s-21-po-24-dekabrya-2026-goda"
+          },
+          {
+            "name": "GameGPU",
+            "url": "https://en.gamegpu.com/news/igry/microsoft-zavershit-2026-god-podborkoj-iz-9-igr-na-xbox"
+          }
+        ]
+      },
       "artikel": [],
       "kurzmeldungen": []
     },
