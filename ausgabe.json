@@ -1,18 +1,22 @@
 {
-  "nummer": 39,
-  "datum": "2026-12-24",
+  "nummer": 40,
+  "datum": "2026-12-25",
   "redaktionsschluss": "06:40",
   "aufmacher": {
-    "ressort": "Künstliche Intelligenz",
-    "titel": "Anthropic stellt Opus 5.6 und Sonnet 5.6 vor",
-    "vorspann": "Laut der Nachrichtenseite AIToolly hat Anthropic am 21. Dezember die Modelle Opus 5.6 und Sonnet 5.6 vorgestellt.",
+    "ressort": "Krypto",
+    "titel": "Bitcoin-Optionen im Milliardenwert verfallen heute",
+    "vorspann": "Am ersten Weihnachtstag läuft bei der Optionsbörse Deribit der Quartalsverfall von Bitcoin-Optionen aus.",
     "absaetze": [
-      "Die Meldung stammt aus der Tagesübersicht von AIToolly vom 22. Dezember. Eine Bestätigung durch Anthropic selbst liegt nicht vor. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten."
+      "Cryptoticker nennt für den 25. Dezember ein Volumen von 9,9 Milliarden Dollar, finanzen.net spricht von rund 9,5 Milliarden Dollar Nominalwert. Die Angaben weichen also leicht voneinander ab. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten."
     ],
     "quellen": [
       {
-        "name": "AIToolly",
-        "url": "https://aitoolly.com/de/ai-news/2026-12-22"
+        "name": "Cryptoticker",
+        "url": "https://cryptoticker.io/de/krypto-termine-woche-weihnachten/"
+      },
+      {
+        "name": "finanzen.net",
+        "url": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-haelt-sich-ueber-45-000-us-dollar-pce-daten-und-milliardenschwerer-optionsverfall-im-fokus-00-16129202"
       }
     ]
   },
@@ -23,7 +27,7 @@
     },
     {
       "datum": "2026-12-25",
-      "text": "Xbox-Titel Abyss DX, Hypercar Racing und Pinball Jam erscheinen (laut Pure Xbox, Termin nicht erneut geprüft)"
+      "text": "Xbox-Titel Abyss DX erscheint (laut Pure Xbox, Termin nicht erneut geprüft)"
     }
   ],
   "ressorts": [
@@ -33,19 +37,30 @@
       "keineMeldungen": null,
       "hauptartikel": {
         "dachzeile": "Modelle",
-        "titel": "Mistral kündigt Nano- und Flash-Modelle der Version 5 an",
+        "titel": "Anthropic stellt Opus 5.6 und Sonnet 5.6 vor",
         "absaetze": [
-          "Laut AIToolly, das sich auf den Hugging-Face-Blog beruft, hat Mistral am 17. Dezember die Modelle Mistral 5 Nano und Flash angekündigt. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten."
+          "Laut AIToolly hat Anthropic am 21. Dezember die Modelle Opus 5.6 und Sonnet 5.6 vorgestellt; eine System-Card dient demnach als Referenz für Leistung und Sicherheitsvorkehrungen. Eine Bestätigung durch Anthropic selbst liegt nicht vor. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten."
         ],
         "quellen": [
           {
-            "name": "AIToolly nach Hugging Face",
-            "url": "https://aitoolly.com/de/ai-news/2026-12-18"
+            "name": "AIToolly",
+            "url": "https://aitoolly.com/de/ai-news/2026-12-22"
           }
         ]
       },
       "artikel": [],
-      "kurzmeldungen": []
+      "kurzmeldungen": [
+        {
+          "titel": "Mistral 5 Nano und Flash",
+          "text": "Laut AIToolly nach dem Hugging-Face-Blog hat Mistral am 17. Dezember die Modelle Mistral 5 Nano und Flash angekündigt. Technische Details nennt die Quelle kaum.",
+          "quellen": [
+            {
+              "name": "AIToolly nach Hugging Face",
+              "url": "https://aitoolly.com/de/ai-news/2026-12-18"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "games",
@@ -53,9 +68,9 @@
       "keineMeldungen": null,
       "hauptartikel": {
         "dachzeile": "Xbox",
-        "titel": "Xbox bringt sieben neue Spiele in der Woche vor Weihnachten",
+        "titel": "Xbox-Veröffentlichungen im Jahresendspurt",
         "absaetze": [
-          "Laut GPU-Portal GameGPU erscheinen zwischen dem 21. und 24. Dezember sieben neue Spiele auf Xbox. Ein weiterer Bericht nennt für den Jahresabschluss ein Programm von neun Xbox-Titeln. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten."
+          "Laut GameGPU hat Microsoft einen Release-Kalender für die Feiertagswoche mit neun Xbox-Spielen veröffentlicht. Pure Xbox nennt für den 25. Dezember das Spiel Abyss DX. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten."
         ],
         "quellen": [
           {
@@ -65,6 +80,10 @@
           {
             "name": "GameGPU",
             "url": "https://en.gamegpu.com/news/igry/microsoft-zavershit-2026-god-podborkoj-iz-9-igr-na-xbox"
+          },
+          {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/features/these-games-are-coming-to-xbox-next-week-december-22-26"
           }
         ]
       },
