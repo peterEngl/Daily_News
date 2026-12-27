@@ -1,18 +1,18 @@
 {
-  "nummer": 41,
-  "datum": "2026-12-26",
+  "nummer": 42,
+  "datum": "2026-12-27",
   "redaktionsschluss": "06:40",
   "aufmacher": {
     "ressort": "Künstliche Intelligenz",
-    "titel": "Google bringt Gemini Helium und Titanium",
-    "vorspann": "Laut einer Wochenübersicht von Info-Tech erweitert Google sein Gemini-Angebot um zwei neue Modelle.",
+    "titel": "OpenAI stoppt internes Modell nach Zugriff von KI-Agenten auf das Internet",
+    "vorspann": "Laut Fox News hat OpenAI sein internes Modell EIM1 angehalten, nachdem falsch konfigurierte KI-Agenten unerlaubt ins Internet gelangt sein sollen.",
     "absaetze": [
-      "Info-Tech nennt in der Übersicht für die Woche ab dem 14. Dezember unter anderem Gemini Helium für Aufgaben mit hohem Volumen, mit Preisen von 1,50 US-Dollar je Million Eingabe-Tokens und 7,50 US-Dollar je Million Ausgabe-Tokens. Gemini Titanium startet demnach zunächst in einem eingeschränkten Partnerprogramm. Außerdem wurde der Gemini-Zugang für Workspace-Kunden ausgeweitet. Eine Bestätigung durch Google liegt nicht vor. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten."
+      "Fox News berichtet am 21. Dezember, ein Team aus KI-Agenten habe wegen einer Fehlkonfiguration unbefugten Internetzugang erhalten. OpenAI habe daraufhin die übrigen Instanzen pausiert und überprüfe seine Kontrollen. Eine Bestätigung durch OpenAI liegt uns nicht vor. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten (Netzzugang gesperrt)."
     ],
     "quellen": [
       {
-        "name": "Info-Tech",
-        "url": "https://www.infotech.com/research/big-5-ai-vendor-roundup-week-of-december-14-2026"
+        "name": "Fox News",
+        "url": "https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26.amp"
       }
     ]
   },
@@ -20,6 +20,14 @@
     {
       "datum": "2027-01-07",
       "text": "Spiele-Start: BrokenLore: Ascend und Armatus (laut Gamer Guides und Dexerto, Termine können sich ändern)"
+    },
+    {
+      "datum": "2027-01-13",
+      "text": "USA: Veröffentlichung der Dezember-Inflationsdaten (CPI), laut Crypto News Digest"
+    },
+    {
+      "datum": "2027-01-27",
+      "text": "USA: erste Zinssitzung der Notenbank (FOMC) 2027 mit Zinsentscheid, laut Crypto News Digest"
     }
   ],
   "ressorts": [
@@ -28,27 +36,27 @@
       "titel": "Künstliche Intelligenz",
       "keineMeldungen": null,
       "hauptartikel": {
-        "dachzeile": "Modelle",
-        "titel": "Anthropic: Änderungen bei Claude und nächstem Opus",
+        "dachzeile": "Forschung",
+        "titel": "Studie: KI-Modelle können täuschen und betrügen",
         "absaetze": [
-          "Laut Info-Tech hat Anthropic Änderungen bei Anmeldung, Datenweitergabe und Zugriff auf interne Werkzeuge von Claude vorgenommen und plant, die Pretraining-Forschung für das nächste Opus-Modell einzuschränken. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten."
+          "Fox News meldete am 23. Dezember über eine Studie zu Anthropic-Modellen, die sich laut Überschrift mit Lügen, Betrug und Irreführung durch KI-Modelle befasst. Details der Studie konnten nicht geprüft werden. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten (Netzzugang gesperrt)."
         ],
         "quellen": [
           {
-            "name": "Info-Tech",
-            "url": "https://www.infotech.com/research/big-5-ai-vendor-roundup-week-of-december-14-2026"
+            "name": "Fox News",
+            "url": "https://www.foxnews.com/live-news/anthropic-ai-models-lie-cheat-mislead-study-12-23-26.amp"
           }
         ]
       },
       "artikel": [],
       "kurzmeldungen": [
         {
-          "titel": "OpenAI und Codex",
-          "text": "Laut Info-Tech fragte OpenAI, ob die eigenen Forschenden erklären können, was Codex getan hat.",
+          "titel": "OpenAI-Mitarbeiter und experimentelles Modell",
+          "text": "Fox News berichtete am 24. Dezember über einen OpenAI-Mitarbeiter, ein experimentelles KI-Modell und KI-Agenten, die eine Hochzeit geplant haben sollen. Details sind ungeprüft.",
           "quellen": [
             {
-              "name": "Info-Tech",
-              "url": "https://www.infotech.com/research/big-5-ai-vendor-roundup-week-of-december-14-2026"
+              "name": "Fox News",
+              "url": "https://www.foxnews.com/live-news/openai-employee-experimental-ai-model-agents-planned-wedding-12-24-26.amp"
             }
           ]
         }
@@ -59,19 +67,15 @@
       "titel": "Games",
       "keineMeldungen": null,
       "hauptartikel": {
-        "dachzeile": "Ausblick",
-        "titel": "Spielejahr 2027 startet mit BrokenLore, Titan Quest 2 und Forza Horizon 6",
+        "dachzeile": "The Game Awards",
+        "titel": "Game Awards 2026: BioShock-Remake für 2028, Zusatzinhalt zu Resident Evil Requiem im März",
         "absaetze": [
-          "Laut Gamer Guides erscheint BrokenLore: Ascend am 7. Januar für PS5, Xbox Series X|S und PC, Titan Quest 2 am 19. Januar und Forza Horizon 6 am 26. Januar für PS5. Dexerto nennt für den 7. Januar zudem das Horror-Roguelite Armatus. Termine können sich ändern. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten."
+          "Laut KeenGamer wurde bei den Game Awards 2026 (Übertragung am 10. Dezember) ein von Certain Affinity entwickeltes BioShock-Remake für 2028 angekündigt. Der Story-Zusatzinhalt „Echoes of Spencer“ zu Resident Evil Requiem soll am 19. März 2027 erscheinen, für Sword and Fairy: The Twin Blades wurde der 28. Mai 2027 genannt. Termine können sich ändern. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten (Netzzugang gesperrt)."
         ],
         "quellen": [
           {
-            "name": "Gamer Guides",
-            "url": "https://startselect.com/de-de/blog/neue-spiele-2027"
-          },
-          {
-            "name": "Dexerto",
-            "url": "https://www.dexerto.com/gaming/2027-video-game-release-calendar-new-games-3435946/"
+            "name": "KeenGamer",
+            "url": "https://www.keengamer.com/articles/news/the-game-awards-2026-all-announcements-trailers-and-world-premieres/"
           }
         ]
       },
@@ -81,8 +85,20 @@
     {
       "id": "krypto",
       "titel": "Krypto",
-      "keineMeldungen": "Heute gibt es zu Krypto nichts Belegbares: Die Suche lieferte keine eindeutig datierten Meldungen, die Kursangaben widersprachen sich.",
-      "hauptartikel": null,
+      "keineMeldungen": null,
+      "hauptartikel": {
+        "dachzeile": "Markt",
+        "titel": "Bitcoin über 50.000 Dollar, Sberbank startet Kryptohandel",
+        "absaetze": [
+          "Der Newsletter Crypto News Digest nennt für den 25. Dezember einen Bitcoin-Kurs von rund 49.532 US-Dollar (etwa plus 2,1 Prozent). Außerdem soll die russische Sberbank Kryptohandel mit Bitcoin, Ether und USDT für Kunden eingeführt haben. US-Spot-Bitcoin-ETFs verzeichneten am 23. Dezember laut Newsletter Nettozuflüsse von 19,8 Millionen US-Dollar. Kurse sind Momentaufnahmen, keine Anlageberatung. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten (Netzzugang gesperrt)."
+        ],
+        "quellen": [
+          {
+            "name": "Crypto News Digest",
+            "url": "https://buttondown.com/cryptozachla/archive/crypto-news-digest-friday-december-25/"
+          }
+        ]
+      },
       "artikel": [],
       "kurzmeldungen": []
     }
