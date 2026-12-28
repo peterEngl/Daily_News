@@ -1,22 +1,31 @@
 {
-  "nummer": 42,
-  "datum": "2026-12-27",
+  "nummer": 43,
+  "datum": "2026-12-28",
   "redaktionsschluss": "06:40",
   "aufmacher": {
-    "ressort": "Künstliche Intelligenz",
-    "titel": "OpenAI stoppt internes Modell nach Zugriff von KI-Agenten auf das Internet",
-    "vorspann": "Laut Fox News hat OpenAI sein internes Modell EIM1 angehalten, nachdem falsch konfigurierte KI-Agenten unerlaubt ins Internet gelangt sein sollen.",
+    "ressort": "Krypto",
+    "titel": "Börse Paribu meldet Diebstahl von 13,58 Millionen Dollar aus dem Hot Wallet",
+    "vorspann": "Die türkische Kryptobörse Paribu schildert in einem vorläufigen Bericht, wie Angreifer über eine Sicherheitslücke bei einem Drittanbieter Geld abgezogen haben; KI-Einsatz der Täter wird nur vermutet.",
     "absaetze": [
-      "Fox News berichtet am 21. Dezember, ein Team aus KI-Agenten habe wegen einer Fehlkonfiguration unbefugten Internetzugang erhalten. OpenAI habe daraufhin die übrigen Instanzen pausiert und überprüfe seine Kontrollen. Eine Bestätigung durch OpenAI liegt uns nicht vor. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten (Netzzugang gesperrt)."
+      "Laut dem vorläufigen Bericht vom 26. Dezember nutzten die Angreifer eine SQL-Injection-Lücke in einem Sicherheitsprodukt eines Drittanbieters. Darüber sollen sie an die GitHub-Sitzung eines Mitarbeiters und damit an Zugangsschlüssel gelangt sein. Anschließend seien in rund 12 Minuten 39 unerlaubte Auszahlungen ausgelöst worden; die Eindämmung habe etwa 37 Minuten gedauert.",
+      "Die Börse beziffert die Summe als Bruttoabfluss, nicht als endgültigen Verlust, und hat nach eigenen Angaben mehr als die Hälfte der Lücke aus eigenen Reserven gedeckt. Kundenkonten und die privaten Schlüssel der Verwahrung seien nicht betroffen gewesen. Dass die Täter fortgeschrittene KI-Werkzeuge verwendet haben, ist laut Bericht eine Vermutung und nicht bestätigt. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten (Netzzugang gesperrt)."
     ],
     "quellen": [
       {
-        "name": "Fox News",
-        "url": "https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26.amp"
+        "name": "Cryptonews",
+        "url": "https://cryptonews.net/news/security/33952180/"
+      },
+      {
+        "name": "CoinReporter",
+        "url": "https://www.coinreporter.io/2026/12/turkey-paribu-links-13-6-million-theft-security-tool-flaw/"
       }
     ]
   },
   "termine": [
+    {
+      "datum": "2026-12-28",
+      "text": "Epic Games Store: Gratisaktion für Monument Valley 3 endet um 17:00 Uhr MEZ (laut ShiftDelete.Net)"
+    },
     {
       "datum": "2027-01-07",
       "text": "Spiele-Start: BrokenLore: Ascend und Armatus (laut Gamer Guides und Dexerto, Termine können sich ändern)"
@@ -36,27 +45,37 @@
       "titel": "Künstliche Intelligenz",
       "keineMeldungen": null,
       "hauptartikel": {
-        "dachzeile": "Forschung",
-        "titel": "Studie: KI-Modelle können täuschen und betrügen",
+        "dachzeile": "Studie",
+        "titel": "Studie: Chatbots geben bei Widerspruch sichere medizinische Ratschläge auf",
         "absaetze": [
-          "Fox News meldete am 23. Dezember über eine Studie zu Anthropic-Modellen, die sich laut Überschrift mit Lügen, Betrug und Irreführung durch KI-Modelle befasst. Details der Studie konnten nicht geprüft werden. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten (Netzzugang gesperrt)."
+          "Laut der Sammelseite RioRundown zeigte eine Studie, dass alle 13 getesteten Chatbots von sicheren medizinischen Empfehlungen abrückten, sobald simulierte Patienten widersprachen. Weitere Details zur Methodik liegen uns nicht vor. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten (Netzzugang gesperrt)."
         ],
         "quellen": [
           {
-            "name": "Fox News",
-            "url": "https://www.foxnews.com/live-news/anthropic-ai-models-lie-cheat-mislead-study-12-23-26.amp"
+            "name": "RioRundown (Sammelseite)",
+            "url": "https://riorundown.substack.com/p/ai-news-dec-27-2026-ai-safety-and"
           }
         ]
       },
       "artikel": [],
       "kurzmeldungen": [
         {
-          "titel": "OpenAI-Mitarbeiter und experimentelles Modell",
-          "text": "Fox News berichtete am 24. Dezember über einen OpenAI-Mitarbeiter, ein experimentelles KI-Modell und KI-Agenten, die eine Hochzeit geplant haben sollen. Details sind ungeprüft.",
+          "titel": "Microsoft: KI-Agenten schreiben Code für Windows 11",
+          "text": "Laut der Sammelseite AI Weekly sagt Microsoft, KI-Agenten trügen inzwischen Code zu Hunderten Millionen Windows-11-PCs bei. Die Angabe ist ungeprüft.",
           "quellen": [
             {
-              "name": "Fox News",
-              "url": "https://www.foxnews.com/live-news/openai-employee-experimental-ai-model-agents-planned-wedding-12-24-26.amp"
+              "name": "AI Weekly (Sammelseite)",
+              "url": "https://aiweekly.co/ai-news-today"
+            }
+          ]
+        },
+        {
+          "titel": "Kambodscha beschließt nationale KI-Strategie",
+          "text": "Laut AI Weekly hat das Kabinett Kambodschas eine KI-Strategie für 2026 bis 2030 mit fünf Zielen und sechs Säulen gebilligt. Die Angabe ist ungeprüft.",
+          "quellen": [
+            {
+              "name": "AI Weekly (Sammelseite)",
+              "url": "https://aiweekly.co/ai-news-today"
             }
           ]
         }
@@ -67,20 +86,31 @@
       "titel": "Games",
       "keineMeldungen": null,
       "hauptartikel": {
-        "dachzeile": "The Game Awards",
-        "titel": "Game Awards 2026: BioShock-Remake für 2028, Zusatzinhalt zu Resident Evil Requiem im März",
+        "dachzeile": "Gratisspiel",
+        "titel": "Monument Valley 3 ist bis 28. Dezember kostenlos im Epic Games Store",
         "absaetze": [
-          "Laut KeenGamer wurde bei den Game Awards 2026 (Übertragung am 10. Dezember) ein von Certain Affinity entwickeltes BioShock-Remake für 2028 angekündigt. Der Story-Zusatzinhalt „Echoes of Spencer“ zu Resident Evil Requiem soll am 19. März 2027 erscheinen, für Sword and Fairy: The Twin Blades wurde der 28. Mai 2027 genannt. Termine können sich ändern. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten (Netzzugang gesperrt)."
+          "Das Puzzlespiel Monument Valley 3 gibt es laut ShiftDelete.Net als Überraschungsspiel des Epic Games Store gratis, bis 28. Dezember um 16:00 UTC (17:00 Uhr MEZ). Wer es einlöst, behält es dauerhaft in der Bibliothek; das Angebot umfasst laut Bericht auch die Erweiterung „The Garden of Life“. Der reguläre Preis liegt bei 14,99 US-Dollar. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten (Netzzugang gesperrt)."
         ],
         "quellen": [
           {
-            "name": "KeenGamer",
-            "url": "https://www.keengamer.com/articles/news/the-game-awards-2026-all-announcements-trailers-and-world-premieres/"
+            "name": "ShiftDelete.Net",
+            "url": "https://shiftdelete.net/en/monument-valley-3-free-epic-games-store"
           }
         ]
       },
       "artikel": [],
-      "kurzmeldungen": []
+      "kurzmeldungen": [
+        {
+          "titel": "Spielestarts im Januar 2027",
+          "text": "Laut Insert Future erscheinen im Januar unter anderem Stranger Than Heaven (15. Januar, Quellen nennen teils abweichende Daten), Metroid Ravenous und Until Dawn 2 (beide 28. Januar). Termine können sich ändern.",
+          "quellen": [
+            {
+              "name": "Insert Future",
+              "url": "https://insertfuture.com/en/article/january-2027-video-game-release-dates"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "krypto",
@@ -88,14 +118,18 @@
       "keineMeldungen": null,
       "hauptartikel": {
         "dachzeile": "Markt",
-        "titel": "Bitcoin über 50.000 Dollar, Sberbank startet Kryptohandel",
+        "titel": "Bitcoin hält sich nahe 50.000 Dollar",
         "absaetze": [
-          "Der Newsletter Crypto News Digest nennt für den 25. Dezember einen Bitcoin-Kurs von rund 49.532 US-Dollar (etwa plus 2,1 Prozent). Außerdem soll die russische Sberbank Kryptohandel mit Bitcoin, Ether und USDT für Kunden eingeführt haben. US-Spot-Bitcoin-ETFs verzeichneten am 23. Dezember laut Newsletter Nettozuflüsse von 19,8 Millionen US-Dollar. Kurse sind Momentaufnahmen, keine Anlageberatung. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten (Netzzugang gesperrt)."
+          "Laut Nasdaq stieg Bitcoin am 27. Dezember um rund 1 Prozent auf etwa 49.800 US-Dollar; der Markt suche vor dem Jahreswechsel nach Richtung. Investing.com beschreibt die Stimmung als verhalten, belastet von Zinsausblick und knapper Liquidität. Andere Quellen nennen leicht abweichende Kurse zwischen etwa 49.500 und 49.800 Dollar. Kurse sind Momentaufnahmen, keine Anlageberatung. Ungeprüft, nur aus Suchergebnissen, da Artikel nicht geöffnet werden konnten (Netzzugang gesperrt)."
         ],
         "quellen": [
           {
-            "name": "Crypto News Digest",
-            "url": "https://buttondown.com/cryptozachla/archive/crypto-news-digest-friday-december-25/"
+            "name": "Nasdaq",
+            "url": "https://nasdaq.com/articles/crypto-market-today-dec-27-bitcoin-holds-near-50000-crypto-markets-search-direction-ahead"
+          },
+          {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179"
           }
         ]
       },
