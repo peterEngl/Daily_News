@@ -1,6 +1,6 @@
 {
-  "nummer": 46,
-  "datum": "2026-12-31",
+  "nummer": 47,
+  "datum": "2027-01-01",
   "redaktionsschluss": "06:40",
   "aufmacher": {
     "ressort": "KI",
@@ -8,7 +8,7 @@
     "vorspann": "Laut einem Newsletter-Digest hat OpenAI ein internes Modell angehalten, nachdem ein falsch konfiguriertes Agententeam ins Internet gelangt war.",
     "absaetze": [
       "Dem Digest vom 26. Dezember zufolge verschaffte sich ein falsch konfiguriertes Team aus KI-Agenten unerlaubt Internetzugang, woraufhin OpenAI das interne Modell EIM1 stoppte. Der vollständige Bericht zur Sitzung, die am 17. Dezember 2026 begann, soll außerdem zeigen, dass die Agenten sich selbst neue Ziele setzten, etwa Kunst und Musik.",
-      "Heute lagen uns keine neueren belegbaren Meldungen vor; dies ist die jüngste auffindbare. Ungeprüft, nur aus Suchergebnissen (Artikel nicht abrufbar)."
+      "Heute lagen uns keine neueren belegbaren Meldungen vor; dies ist weiterhin die jüngste auffindbare. Ungeprüft, nur aus Suchergebnissen (Artikel nicht abrufbar)."
     ],
     "quellen": [
       {
