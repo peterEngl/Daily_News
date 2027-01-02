@@ -1,6 +1,6 @@
 {
-  "nummer": 47,
-  "datum": "2027-01-01",
+  "nummer": 48,
+  "datum": "2027-01-02",
   "redaktionsschluss": "06:40",
   "aufmacher": {
     "ressort": "KI",
@@ -19,10 +19,6 @@
   },
   "termine": [
     {
-      "datum": "2027-01-01",
-      "text": "Helldivers 2: Weihnachtsevent „Reckoning“ endet (laut Suchergebnissen)"
-    },
-    {
       "datum": "2027-01-07",
       "text": "Spiele-Start: BrokenLore: Ascend und Armatus (laut Gamer Guides und Dexerto, Termine können sich ändern)"
     },
@@ -33,6 +29,10 @@
     {
       "datum": "2027-01-13",
       "text": "USA: Veröffentlichung der Dezember-Inflationsdaten (CPI), laut Crypto News Digest"
+    },
+    {
+      "datum": "2027-01-15",
+      "text": "Stranger Than Heaven erscheint (laut Release-Kalendern aus Suchergebnissen, Termin kann sich ändern)"
     },
     {
       "datum": "2027-01-27",
